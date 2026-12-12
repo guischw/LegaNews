@@ -1,0 +1,763 @@
+{
+ "geradoEm": "2026-12-12T03:32:44.142Z",
+ "fontes": [
+  {
+   "url": "https://portalpopline.com.br/feed/",
+   "tipo": "br",
+   "ok": true,
+   "itens": 10
+  },
+  {
+   "url": "https://rollingstone.uol.com.br/feed/",
+   "tipo": "br",
+   "ok": true,
+   "itens": 10
+  },
+  {
+   "url": "https://www.vagalume.com.br/news/index.xml",
+   "tipo": "br",
+   "ok": true,
+   "itens": 25
+  },
+  {
+   "url": "https://pitchfork.com/rss/news/",
+   "tipo": "int",
+   "ok": true,
+   "itens": 25
+  },
+  {
+   "url": "https://www.rollingstone.com/music/music-news/feed/",
+   "tipo": "int",
+   "ok": true,
+   "itens": 10
+  },
+  {
+   "url": "https://www.nme.com/news/music/feed",
+   "tipo": "int",
+   "ok": true,
+   "itens": 10
+  }
+ ],
+ "itens": [
+  {
+   "title": "Pussycat Dolls adiam show e Nicole Scherzinger marca show solo no mesmo dia",
+   "description": "Crédito: Nicole Scherzinger/Reprodução\nNicole Scherzinger confirmou show solo na mesma data, após o adiamento da primeira apresentação do Pussycat Dolls em 2027.",
+   "link": "https://portalpopline.com.br/pussycat-dolls-adia-show-nicole-scherzinger-solo-mesmo-dia/",
+   "pubDate": "2026-12-11T21:00:30.000Z",
+   "thumbnail": "https://portalpopline.com.br/wp-content/uploads/2026/07/nicole-scherzinger-reage-post-rumores-show-the-pussycat-dolls-brasil.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Léo Foguete x Simone Mendes: o que cada um diz sobre suposta briga",
+   "description": "(Foto: Globo / Lucas Teixeira / TikTok @leofoguete / Lucas Ramos / Brazil News)\nLéo Foguete desconversou sobre a cara feia no Prêmio Multishow após a vitória de Simone Mendes. Já ela nega ter deixado de seguir o cantor no Instagram.",
+   "link": "https://portalpopline.com.br/leo-foguete-x-simone-mendes-suposta-briga/",
+   "pubDate": "2026-12-11T20:51:44.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/leo-foguete-simone-mendes.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Anitta aposta em novos feats. para os próximos meses: “Nada meu”",
+   "description": "(Foto: Andy Santana e Iwi Onodera / Brazil News)\nAnitta não lançará nova edição do \"Ensaios da Anitta\" em 2026, mas prepara músicas em parceria para o verão, com Lagum e Teto, e um álbum de funk com Pedro Sampaio.",
+   "link": "https://portalpopline.com.br/anitta-aposta-novos-feats-proximos-meses-nada-meu/",
+   "pubDate": "2026-12-11T20:13:11.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/anitta-branco.jpeg",
+   "_tipo": "br"
+  },
+  {
+   "title": "BTS, TWICE e SEVENTEEN lideram ranking das turnês de K-pop mais lucrativas; veja o Top 10",
+   "description": "Crédito: BTS/Reprodução\nBTS lidera o ranking das turnês de K-pop mais lucrativas, segundo a Billboard US, seguido por TWICE e SEVENTEEN. Veja os números completos!",
+   "link": "https://portalpopline.com.br/bts-lidera-maiores-turnes-k-pop-veja-top-top-10/",
+   "pubDate": "2026-12-11T20:03:33.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/10/bts-normal.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Aguinaldo Silva é alvo de ação por transfobia contra Liniker no Instagram",
+   "description": "(Fotos: Letycia Miller / Brazil News / Globo/ Dani Toviansky)\nAssociação do Orgulho LGBTQIAPN+ de São Paulo prepara ações civil e criminal contra Aguinaldo Silva por comentário considerado transfóbico em foto de Liniker no Prêmio Multishow.",
+   "link": "https://portalpopline.com.br/aguinaldo-silva-alvo-acao-transfobia-contra-liniker/",
+   "pubDate": "2026-12-11T19:12:07.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/liniker-premio-multishow.jpeg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Lady Gaga entra para mundo dos games com atuação em “The Witcher 4”",
+   "description": "(Foto: Divulgação)\nLady Gaga será a vilã Aurelia Vanderhoff em \"The Witcher 4\", anunciada de surpresa no The Game Awards. A cantora emprestou voz e aparência à personagem.",
+   "link": "https://portalpopline.com.br/lady-gaga-game-the-witcher-4/",
+   "pubDate": "2026-12-11T18:24:08.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/lady-gaga-the-witcher.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Ludmilla e Marina Sena levam MPB, funk e pop ao sorteio da Copa do Mundo Feminina 2027; veja performances",
+   "description": "Crédito: Globoplay e FIFA\nLudmilla e Marina Sena misturaram MPB, funk e pop no sorteio da Copa do Mundo Feminina 2027, no MAM-RJ, que definiu os oito grupos e os adversários do Brasil.",
+   "link": "https://portalpopline.com.br/ludmilla-e-marina-sena-levam-mpb-funk-e-pop-ao-sorteio-da-copa-do-mundo-feminina-2027-veja/",
+   "pubDate": "2026-12-11T18:12:40.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/ludmilla-marina-sena-show-sorteio-copa-feminina-2027.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Justin Timberlake diz que autobiografia de Britney Spears não é fiel à realidade",
+   "description": "(Foto: AppleTV+ / Buzz)\nJustin Timberlake comentou a autobiografia de Britney Spears, \"A Mulher em Mim\", em documentário da AppleTV+. No livro, a cantora relata traição e um aborto durante o relacionamento.",
+   "link": "https://portalpopline.com.br/justin-timberlake-autobiografia-britney-spears-nao-fiel-realidade/",
+   "pubDate": "2026-12-11T17:43:07.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/justin-timberlake-apple.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Fetiche por pés? Gloria Groove revela: “Pegou meu dedão e enfiou na boca… parabéns!”",
+   "description": "(Foto: YouTube / Grindr)\nEm podcast apresentado para o Grindr, Gloria Groove revelou que gosta de carinho nos pés durante o sexo. Diego Martins e Valesca Popozuda também falaram sobre o assunto.",
+   "link": "https://portalpopline.com.br/fetiche-pes-gloria-groove/",
+   "pubDate": "2026-12-11T17:08:12.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/11/gloria-groove-podcast-biscoitada.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Janet Jackson defende Justin Timberlake: “Foi tratado de forma muito injusta”",
+   "description": "(Foto: Super Bowl)\nJanet Jackson aceitou participar do documentário de Justin Timberlake para a Apple e defendeu o cantor ao relembrar a polêmica apresentação no Super Bowl de 2004.",
+   "link": "https://portalpopline.com.br/janet-jackson-defende-justin-timberlake/",
+   "pubDate": "2026-12-11T16:34:06.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/janet-jackson-justin-timberlake.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Apesar de assinar a trilha sonora de ‘GTA 6’, a dupla Justice nunca jogou ‘GTA’",
+   "description": "Gaspard Augé elogiou a curadoria musical de 'GTA 6' em entrevista ao G1: 'Não há nenhum outro jogo que tenha tentado isso antes'\nO post Apesar de assinar a trilha sonora de ‘GTA 6’, a dupla Justice nunca jogou ‘GTA’ apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/rs-gaming/apesar-de-assinar-a-trilha-sonora-de-gta-6-a-dupla-justice-nunca-jogou-gta/",
+   "pubDate": "2026-12-11T19:25:45.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/11/justice-John-Parra-Getty-Images-foto-jornalística-2306346713-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Os 26 melhores álbuns de hip-hop de 2026",
+   "description": "Enquanto a internet debatia se o rap estava morto, Rapsody fez uma homenagem a Sun Ra com George Clinton e Sideshow contou uma fábula ao longo de quatro discos\nO post Os 26 melhores álbuns de hip-hop de 2026 apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/musica/os-26-melhores-albuns-de-hip-hop-de-2026/",
+   "pubDate": "2026-12-11T19:24:38.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/12/God-Gotta-Afro-Gold-Hoops-‘Snakes-Ladders-e-‘ITS-BEEN-AWFULFoto_-Reproducao-406x228.png",
+   "_tipo": "br"
+  },
+  {
+   "title": "‘Batman 2’ está sendo filmado em ordem cronológica, segundo Sebastian Stan",
+   "description": "Ator comentou que modelo de gravação torna o trabalho 'mais desafiador' do que imaginava\nO post ‘Batman 2’ está sendo filmado em ordem cronológica, segundo Sebastian Stan apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/cinema/batman-2-esta-sendo-filmado-em-ordem-cronologica-segundo-sebastian-stan/",
+   "pubDate": "2026-12-11T19:17:05.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/12/Batman_-Parte-2-esta-sendo-filmado-em-ordem-cronologica-segundo-Sebastian-StanParas-Griffin_Getty-Images-1200857556-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Sebastian Stan para Olivia Wilde: ‘Você tem que me dirigir um dia’",
+   "description": "Durante entrevista para a série Actors on Actors, da Variety, atores conversaram sobre direção, escolhas de carreira e seus trabalhos mais recentes\nO post Sebastian Stan para Olivia Wilde: ‘Você tem que me dirigir um dia’ apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/cinema/sebastian-stan-para-olivia-wilde-voce-tem-que-me-dirigir-um-dia/",
+   "pubDate": "2026-12-11T18:31:54.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/12/Foto_-Dia-Dipasupil_Getty-Images-Foto_-Paras-Griffin-_-Getty-Images-2258020213-1200857556-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Filme-concerto da despedida de Ozzy Osbourne e Black Sabbath chega aos formatos físico e digital",
+   "description": "“Ozzy Osbourne & Black Sabbath: Back To The Beginning” eterniza o show final da formação original da banda, gravado em julho de 2025 na Inglaterra\nO post Filme-concerto da despedida de Ozzy Osbourne e Black Sabbath chega aos formatos físico e digital apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/musica/filme-concerto-da-despedida-de-ozzy-osbourne-e-black-sabbath-chega-aos-formatos-fisico-e-digital/",
+   "pubDate": "2026-12-11T18:31:10.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/12/Ozzy-Osbourne-em-Back-To-The-Beginning-Foto_-Divulgacao-406x228.png",
+   "_tipo": "br"
+  },
+  {
+   "title": "Milo Ventimiglia relembra Hayden Panettiere após morte ‘chocante’: ‘Alma linda’",
+   "description": "O ator de \"Heroes\" falou sobre sua colega de elenco e ex-namorada no tapete vermelho da celebração dos 100 anos da NBC\nO post Milo Ventimiglia relembra Hayden Panettiere após morte ‘chocante’: ‘Alma linda’ apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/entretenimento/milo-ventimiglia-relembra-hayden-panettiere-apos-morte-chocante-alma-linda/",
+   "pubDate": "2026-12-11T18:15:44.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/12/Milo-Ventimiglia-e-Hayden-Panettiere-em-2007-Foto_-Albert-L.-Ortega_WireImage_Getty-Images-406x228.png",
+   "_tipo": "br"
+  },
+  {
+   "title": "‘NSync se sentiu enganado quando Justin Timberlake seguiu carreira solo — e outras revelações da série documental",
+   "description": "Os dois primeiros episódios da série de quatro partes analisam os percalços do início da carreira da estrela pop\nO post ‘NSync se sentiu enganado quando Justin Timberlake seguiu carreira solo — e outras revelações da série documental apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/entretenimento/nsync-se-sentiu-enganado-quando-justin-timberlake-seguiu-carreira-solo-e-outras-revelacoes-da-serie-documental/",
+   "pubDate": "2026-12-11T17:57:05.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/12/Justin-Timberlake-no-trailer-de-_Timberlake-Timberlake_-Foto_-Reproducao-406x228.png",
+   "_tipo": "br"
+  },
+  {
+   "title": "Racionais MC’s anunciam primeiro EP de inéditas em 12 anos",
+   "description": "Intitulado 'terradeninguem.com', projeto antecipa o novo álbum completo do quarteto, previsto para chegar às plataformas digitais em 2027\nO post Racionais MC’s anunciam primeiro EP de inéditas em 12 anos apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/musica/racionais-mcs-anunciam-primeiro-ep-de-ineditas-em-12-anos/",
+   "pubDate": "2026-12-11T17:46:14.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2024/09/racionais-mcs-rap-edi-rock-ice-blue-mano-brown-kl-jay-foto-divulgacao.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Ouça a música “My Only Vice” de The Weeknd e Justice, do filme GTA VI, do lado de fora de Vice City",
+   "description": "O cantor também fez um dueto com Michael McDonald em \"Starting From Zero\" de GTA VI no The Game Awards\nO post Ouça a música “My Only Vice” de The Weeknd e Justice, do filme GTA VI, do lado de fora de Vice City apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/rs-gaming/ouca-a-musica-my-only-vice-de-the-weeknd-e-justice-do-filme-gta-vi-do-lado-de-fora-de-vice-city/",
+   "pubDate": "2026-12-11T17:26:58.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/12/The-Weeknd-pela-Rockstar-Foto_-Reproducao-406x228.png",
+   "_tipo": "br"
+  },
+  {
+   "title": "Assassino de John Lennon diz à junta de condicional que agiu ‘para ser famoso’",
+   "description": "Negado pela 14ª vez em 2025, pedido de liberdade condicional de Mark David Chapman veio acompanhado da confissão de que matou o músico em busca de fama\nO post Assassino de John Lennon diz à junta de condicional que agiu ‘para ser famoso’ apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/musica/assassino-de-john-lennon-diz-a-junta-de-condicional-que-agiu-para-ser-famoso/",
+   "pubDate": "2026-12-11T16:53:18.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2025/05/john-lennon-beatles-1969-foto-bettmann-517720902.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Jão lança \"Língua Particular\", primeira música escrita ao lado do namorado",
+   "description": "Single surpresa saiu na quinta-feira (10), composto com Pedro Tófani e o produtor Zebu, e foi anunciado com uma foto de beijo do casal",
+   "link": "https://www.vagalume.com.br/news/2026/12/11/jao-lanca-lingua-particular-primeira-musica-escrita-ao-lado-do-namorado.html",
+   "pubDate": "2026-12-12T00:02:13.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58238-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Pussycat Dolls perdem data em janeiro, e Nicole Scherzinger confirma show solo no mesmo dia",
+   "description": "Concerto do trio no Quirguistão foi remarcado sem nova data; no mesmo 17 de janeiro, a vocalista canta sozinha em Pattaya, na Tailândia",
+   "link": "https://www.vagalume.com.br/news/2026/12/11/pussycat-dolls-perdem-data-em-janeiro-e-nicole-scherzinger-confirma-show-solo-no-mesmo-dia.html",
+   "pubDate": "2026-12-11T23:49:07.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58237-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Imagine Dragons e Lil Baby lançam \"Don't Forget Where You Came From\". Confira com letra e tradução!",
+   "description": "Parceria foi apresentada no trailer de \"Injustice 3\" e ganhou clipe oficial nesta sexta; veja com letra e tradução",
+   "link": "https://www.vagalume.com.br/news/2026/12/11/imagine-dragons-e-lil-baby-lancam-dont-forget-where-you-came-from-confira-com-letra-e-traducao.html",
+   "pubDate": "2026-12-11T18:59:29.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58236-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Chlöe pede dinheiro de Natal no clipe de \"MONEY 4 CHRISTMAS\". Veja com letra e tradução!",
+   "description": "Faixa está em \"A CHLÖE CHRISTMAS\", EP natalino que a cantora escreveu e produziu sozinha",
+   "link": "https://www.vagalume.com.br/news/2026/12/11/chloe-pede-dinheiro-de-natal-no-clipe-de-money-4-christmas-veja-com-letra-e-traducao.html",
+   "pubDate": "2026-12-11T18:53:33.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58235-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Xuxa anuncia show na Argentina e escolhe estádio histórico para o último voo da nave",
+   "description": "Performance em Buenos Aires, marcada para novembro de 2027, vai encerrar a turnê de despedida; Venda de ingressos começa na terça-feira (15)",
+   "link": "https://www.vagalume.com.br/news/2026/12/11/xuxa-anuncia-show-na-argentina-e-escolhe-estadio-historico-para-o-ultimo-voo-da-nave.html",
+   "pubDate": "2026-12-11T14:31:58.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58232-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Depois de cabrito, Ana Castela ganha coelho de fã no palco e ameaça proibir animais nos shows",
+   "description": "Cantora recebeu o bicho numa caixa cor-de-rosa durante apresentação em Sidrolândia (MS) e contou que, dias antes, já tinha ganhado um cabrito",
+   "link": "https://www.vagalume.com.br/news/2026/12/11/depois-de-cabrito-ana-castela-ganha-coelho-de-fa-no-palco-e-ameaca-proibir-animais-nos-shows.html",
+   "pubDate": "2026-12-11T14:31:49.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58231-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Duo de rock de Ryan Gosling, Dead Man's Bones lança \"Blue Light\". Ouça com letra e tradução!",
+   "description": "Banda do ator com Zach Shields deixa os fantasmas de lado e fala sobre a passagem do tempo na nova faixa, finalizada no Capitol Studios",
+   "link": "https://www.vagalume.com.br/news/2026/12/11/duo-de-rock-de-ryan-gosling-dead-mans-bones-lanca-blue-light-ouca-com-letra-e-traducao.html",
+   "pubDate": "2026-12-11T12:38:30.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58230-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Jota Quest fala pela 1ª vez sobre cancelamento de show no casamento de Viih Tube: \"Incomodo\"",
+   "description": "Vocalista Rogério Flausino comentou o show desmarcado em agosto e diz que a banda \"tentou fazer isso a melhor maneira possível\"",
+   "link": "https://www.vagalume.com.br/news/2026/12/11/jota-quest-fala-pela-1-vez-sobre-cancelamento-de-show-no-casamento-de-viih-tube-incomodo.html",
+   "pubDate": "2026-12-11T11:04:59.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58229-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Justice e The Weeknd lançam \"My Only Vice\", música do final de \"GTA VI\". Ouça com letra e tradução!",
+   "description": "A parceria com o duo francês toca na missão final do game e foi cantada ao vivo pela primeira vez no The Game Awards",
+   "link": "https://www.vagalume.com.br/news/2026/12/11/justice-e-the-weeknd-lancam-my-only-vice-musica-do-final-de-gta-vi-ouca-com-letra-e-traducao.html",
+   "pubDate": "2026-12-11T04:37:57.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58228-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "JADE chama Lara Raj, do KATSEYE, para \"Angel Of My Dreams 222\". Ouça com letra e tradução!",
+   "description": "Ex-integrante do Little Mix tinha citado a cantora do KATSEYE como escolha ideal para o remix",
+   "link": "https://www.vagalume.com.br/news/2026/12/11/jade-chama-lara-raj-do-katseye-para-angel-of-my-dreams-222-ouca-com-letra-e-traducao.html",
+   "pubDate": "2026-12-11T04:16:57.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58227-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Lady Gaga será a vilã do game \"The Witcher 4\". Veja um trecho!",
+   "description": "Cantora vive Aurelia Vanderhoff, governadora de Cintra, no novo trailer do RPG exibido no The Game Awards; Geralt também está de volta",
+   "link": "https://www.vagalume.com.br/news/2026/12/11/lady-gaga-sera-a-vila-do-game-the-witcher-4-veja-um-trecho.html",
+   "pubDate": "2026-12-11T03:03:48.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58226-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Don McLean, voz do hit \"American Pie\", morre aos 81 anos ",
+   "description": "Cantor norte-americano teve uma parada cardíaca na Califórnia e já tinha datas marcadas para uma turnê de despedida em 2027",
+   "link": "https://www.vagalume.com.br/news/2026/12/10/don-mclean-voz-do-hit-american-pie-morre-aos-81-anos.html",
+   "pubDate": "2026-12-11T00:06:24.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58225-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Anitta diz ter perdido seguidores por exaltar o candomblé: \"Tem muito preconceito\"",
+   "description": "Na noite do Prêmio Multishow, a cantora disse que o candomblé no projeto \"EQUILIBRIVM\" afasta parte do público, mas que engajamento deixou de ser prioridade",
+   "link": "https://www.vagalume.com.br/news/2026/12/10/anitta-diz-ter-perdido-seguidores-por-exaltar-o-candomble-tem-muito-preconceito.html",
+   "pubDate": "2026-12-10T19:50:53.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58216-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Olivia Dean faz performance no famoso Tiny Desk. Assista na íntegra!",
+   "description": "Cantora britânica abriu o coração sobre o medo de se apaixonar de novo e passou por \"Man I Need\" e \"A Couple Minutes\" no show intimista da NPR",
+   "link": "https://www.vagalume.com.br/news/2026/12/10/olivia-dean-faz-performance-no-famoso-tiny-desk-assista-na-integra.html",
+   "pubDate": "2026-12-10T19:42:08.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58215-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Jornalista revela quanto Fiuk ganhou em seu primeiro dia em plataforma de conteúdo adulto",
+   "description": "Valor foi divulgado por Leo Dias em programa de TV; no ritmo atual, o cantor pode passar de R$ 2 milhões no primeiro mês",
+   "link": "https://www.vagalume.com.br/news/2026/12/10/jornalista-revela-quanto-fiuk-ganhou-em-seu-primeiro-dia-em-plataforma-de-conteudo-adulto.html",
+   "pubDate": "2026-12-10T19:28:40.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58214-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Dona Ruth fala sobre guarda de Leo com Murilo Huff: \"Eu creio na Justiça\"",
+   "description": "Em entrevista à BandTV, a mãe de Marília Mendonça falou da relação com o ex-genro e contou como Leo reage às fotos da mãe",
+   "link": "https://www.vagalume.com.br/news/2026/12/10/dona-ruth-fala-sobre-guarda-de-leo-com-murilo-huff-eu-creio-na-justica.html",
+   "pubDate": "2026-12-10T19:27:35.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58213-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Alanis Morissette volta ao Brasil para show único em São Paulo. Veja todos os detalhes!",
+   "description": "A cantora canadense se apresenta no Nubank Parque,em novembro de 2027. A venda geral de ingressos começa no dia 16 de dezembro.",
+   "link": "https://www.vagalume.com.br/news/2026/12/10/alanis-morissette-volta-ao-brasil-para-show-unico-em-sao-paulo-veja-todos-os-detalhes.html",
+   "pubDate": "2026-12-10T19:08:03.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58212-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Sleep Token leva \"Alkaline\" para Halo, e a ligação da banda com o game vem de longe",
+   "description": "Versão retrabalhada do hit de 2021 embala vídeo com cenas de \"Halo: Reach\" a poucos dias do Halo Fest, festa dos 25 anos da franquia em Seattle",
+   "link": "https://www.vagalume.com.br/news/2026/12/10/sleep-token-leva-alkaline-para-halo-e-a-ligacao-da-banda-com-o-game-vem-de-longe.html",
+   "pubDate": "2026-12-10T17:48:11.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58211-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Biel contesta troféu de Anitta no brega e dispara contra o Prêmio Multishow",
+   "description": "Ex-peão de \"A Fazenda\" usou números de streaming para defender Yasmin Sensação e Natanzinho Lima na categoria Brega/Arrocha do Ano",
+   "link": "https://www.vagalume.com.br/news/2026/12/10/biel-contesta-trofeu-de-anitta-no-brega-e-dispara-contra-o-premio-multishow.html",
+   "pubDate": "2026-12-10T17:21:14.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58210-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Jennifer Lopez revela crise com os filhos após fim com Ben Affleck: \"Eles me atacaram\"",
+   "description": "Em podcast de Michelle Obama, cantora contou que escondeu a dor da separação dos gêmeos até uma conversa que terminou em choro",
+   "link": "https://www.vagalume.com.br/news/2026/12/10/jennifer-lopez-revela-crise-com-os-filhos-apos-fim-com-ben-affleck-eles-me-atacaram.html",
+   "pubDate": "2026-12-10T14:31:11.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58209-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Três músicas inéditas de Jão vêm à tona e fãs já falam em deluxe de \"Memórias Póstumas\"",
+   "description": "Faixas feitas com o produtor Zebu lembram o caminho de \"Super\", que virou \"Supernova\" no ano seguinte; o cantor ainda não falou sobre planos",
+   "link": "https://www.vagalume.com.br/news/2026/12/10/tres-musicas-ineditas-de-jao-vem-a-tona-e-fas-ja-falam-em-deluxe-de-memorias-postumas.html",
+   "pubDate": "2026-12-10T12:58:22.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58208-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Anitta anuncia álbum com Pedro Sampaio para 2027 e \"EQUILIBRIVM III\" para 2028",
+   "description": "Depois de levar cinco troféus no Prêmio Multishow 2026, a cantora contou que o disco com o DJ sai em 2027 e a terceira parte da trilogia, em 2028",
+   "link": "https://www.vagalume.com.br/news/2026/12/10/anitta-anuncia-album-com-pedro-sampaio-para-2027-e-equilibrivm-iii-para-2028.html",
+   "pubDate": "2026-12-10T12:45:22.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58207-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Os Paralamas do Sucesso prometem músicas esquecidas em nova turnê; veja datas no Rio e em SP",
+   "description": "Estreia é em 17 de abril no Qualistage, no Rio; em 1º de maio, o show chega ao Espaço Unimed, em São Paulo. Ingressos já estão à venda",
+   "link": "https://www.vagalume.com.br/news/2026/12/09/os-paralamas-do-sucesso-prometem-musicas-esquecidas-em-nova-turne-veja-datas-no-rio-e-em-sp.html",
+   "pubDate": "2026-12-09T23:47:13.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58206-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Shows da posse de Lula terão verba pública e patrocínio privado, sem cachê aos artistas",
+   "description": "Nota do Planalto detalha divisão de custos entre governo e patrocinadores; Roger Waters está confirmado e Liniker, Jão e Fresno seguem em negociação",
+   "link": "https://www.vagalume.com.br/news/2026/12/09/shows-da-posse-de-lula-terao-verba-publica-e-patrocinio-privado-sem-cache-aos-artistas.html",
+   "pubDate": "2026-12-09T23:21:31.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58205-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Pink pede divórcio de Carey Hart após 21 anos e explica fim do casamento: \"Não é dramático\"",
+   "description": "Cantora e ex-piloto de motocross encerram união e pedem privacidade para os filhos, Willow e Jameson",
+   "link": "https://www.vagalume.com.br/news/2026/12/09/pink-pede-divorcio-de-carey-hart-apos-21-anos-e-explica-fim-do-casamento-nao-e-dramatico.html",
+   "pubDate": "2026-12-09T17:38:44.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58204-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Yo La Tengo Detail Spring 2027 Tour",
+   "description": "Experience “An Evening With Yo La Tengo” across North America in May and June",
+   "link": "https://pitchfork.com/story/yo-la-tengo-detail-spring-2027-tour/",
+   "pubDate": "2026-12-11T23:20:30.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1c34b68011902d23248d41/master/pass/Yo-La-Tengo-Ira-Kaplan.jpeg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Gotye Sues Doechii for $10 Million Over “Anxiety” Sample",
+   "description": "In a new lawsuit, the Dutch singer claims he has “not received a single dollar” from Doechii’s hit",
+   "link": "https://pitchfork.com/story/gotye-seeks-dollar10-million-from-doechii-over-anxiety-sample/",
+   "pubDate": "2026-12-11T22:17:58.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1c6dc2d958d1a7f97d8e73/master/pass/MixCollage-11-Dec-2026-04-39-PM-407.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Watch MIKE Reflect on One-Sided Relationships in “Mt. Misery” Video",
+   "description": "It’s the New York rapper’s first solo track since last year’s Showbiz!",
+   "link": "https://pitchfork.com/story/watch-mike-reflect-on-one-sided-relationships-in-mt-misery-video/",
+   "pubDate": "2026-12-11T18:45:28.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1c3aba08fb65d82be4296b/master/pass/unnamed%20(75).jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Hear Dead Man’s Bones’ New Song “Blue Light”",
+   "description": "The second comeback single from Ryan Gosling and Zach Shields’ ooky-spooky folk duo",
+   "link": "https://pitchfork.com/story/hear-dead-mans-bones-new-song-blue-light/",
+   "pubDate": "2026-12-11T17:22:13.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1c1733b28193d84b62e8e8/master/pass/Dead-Mans-Bones.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "The Weeknd and Justice Premiere New Song in GTA VI Universe",
+   "description": "An animated Abel Tesfaye rematerialises IRL to duet with Michael McDonald in an elaborate Game Awards performance",
+   "link": "https://pitchfork.com/story/the-weeknd-and-justice-premiere-new-song-in-gta-vi-universe/",
+   "pubDate": "2026-12-11T17:02:39.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1c2be5b23187570a204fa9/master/pass/justice-weeknd-gta-vi-new-song-vice.JPG",
+   "_tipo": "int"
+  },
+  {
+   "title": "MJ Lenderman Shares Holiday Song “J. Christmas”",
+   "description": "“Santa and the mall cops/All said goodbye to joy”",
+   "link": "https://pitchfork.com/story/mj-lenderman-shares-holiday-song-j-christmas/",
+   "pubDate": "2026-12-11T15:35:13.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1c1800a5f0cc196d39400a/master/pass/mj-lenderman-christmas-song.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "6 New Albums You Should Listen to Now: Justice, Xaviersobased, and More",
+   "description": "Stream new releases from Xaviersobased, Baby Osamaa, and Oklou",
+   "link": "https://pitchfork.com/story/6-new-albums-you-should-listen-to-now-justice-xaviersobased-and-more/",
+   "pubDate": "2026-12-11T14:55:06.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b173aac79a9cd9947c7ebf6/master/pass/2H5A3791.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Don McLean, Chronicler of the ’60s With “American Pie,” Dies at 81",
+   "description": "The folk singer-songwriter suffered a heart attack related to complications from heart disease",
+   "link": "https://pitchfork.com/story/don-mclean-chronicler-of-the-60s-with-american-pie-dies-at-81/",
+   "pubDate": "2026-12-10T21:56:07.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1b1b04f88b51af71467dc6/master/pass/Don-Mclean.jpeg",
+   "_tipo": "int"
+  },
+  {
+   "title": "goat (jp) Plot 2027 North American Tour",
+   "description": "The Osaka band will make stops in New York, Los Angeles, Toronto, and more",
+   "link": "https://pitchfork.com/story/goat-jp-plot-2027-north-american-tour/",
+   "pubDate": "2026-12-10T21:51:41.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1b15d1be1ad41f0e4e2c47/master/pass/111%20photo%20by%20Yoshikazu%20Inoue.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Lindsey Buckingham Is an Indie Rock Artist Now",
+   "description": "The former Fleetwood Mac musician will release his next solo album on Secretly Canadian",
+   "link": "https://pitchfork.com/story/lindsey-buckingham-is-an-indie-rock-artist-now/",
+   "pubDate": "2026-12-10T20:14:18.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1afc6f0818b893686016ee/master/pass/Lindsey-Buckingham.jpeg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Randy Newman Wrote a Song About Taylor Swift",
+   "description": "In it, he calls her “the greatest celebrity the world has ever known”",
+   "link": "https://pitchfork.com/story/randy-newman-wrote-a-song-about-taylor-swift/",
+   "pubDate": "2026-12-10T19:23:38.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1afa2a0818b893686016c0/master/pass/MixCollage-10-Dec-2026-01-50-PM-6098.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "OsamaSon Drop-Dashes Into Sonic the Hedgehog 4 Soundtrack",
+   "description": "Give “Too Fast 4 U!” a spin now",
+   "link": "https://pitchfork.com/story/osamason-drop-dashes-into-sonic-the-hedgehog-4-soundtrack/",
+   "pubDate": "2026-12-10T16:01:03.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1acbf5093ac76929895bd2/master/pass/osamason-sonic-song-too-fast.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Ellie Goulding Drops Lawsuit Against Ex-Managers Over Live Nation Ties",
+   "description": "Goulding had accused TaP Management’s Benedict Mawson and Edward Millett of failing to disclose a business relationship that constituted a conflict of interest",
+   "link": "https://pitchfork.com/story/ellie-goulding-drops-lawsuit-against-ex-managers-over-live-nation-ties/",
+   "pubDate": "2026-12-10T01:45:56.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b19f2e5af08b8b22f6f0c3a/master/pass/GettyImages-2283748308.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "A Twin Peaks Video Game Is Coming",
+   "description": "With the blessing of David Lynch’s estate",
+   "link": "https://pitchfork.com/story/a-twin-peaks-video-game-is-coming/",
+   "pubDate": "2026-12-09T23:56:00.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b19e49d0cc0c4095cbf1221/master/pass/GettyImages-85377781.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Modern Baseball Announce 10th Anniversary Reissue of Holy Ghost",
+   "description": "The beloved Philadelphia emo band has tacked on unreleased rarities, demos, and live tracks",
+   "link": "https://pitchfork.com/story/modern-baseball-announce-10th-anniversary-reissue-of-holy-ghost/",
+   "pubDate": "2026-12-09T17:14:29.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b198a01faf6eab242482816/master/pass/unnamed%20(25).jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Hurray for the Riff Raff Plots 2027 Tour",
+   "description": "The North American dates feature support from Wendy Eisenberg, Sen Morimoto, or Brennan Wedl",
+   "link": "https://pitchfork.com/story/hurray-for-the-riff-raff-plots-2027-tour/",
+   "pubDate": "2026-12-09T15:05:43.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b196ade47353910a379325a/master/pass/hurray-riff-raff-tour.jpeg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
+   "description": "D’Angelo, Rostam, and the Strokes also get the seal of approval",
+   "link": "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/",
+   "pubDate": "2026-12-09T11:56:24.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b193e895a20114930159b02/master/pass/obama-2026-playlist.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Vevo Is Shutting Down After 17 Years",
+   "description": "The music video company will shutter on March 30",
+   "link": "https://pitchfork.com/story/vevo-is-shutting-down-after-17-years/",
+   "pubDate": "2026-12-08T19:47:39.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b185b06d0e648601846171c/master/pass/GettyImages-2252885319.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Asobi Seksu Announce 20th Anniversary Edition of Citrus",
+   "description": "The band is celebrating with a new cover of the Ramones’ “Merry Christmas (I Don’t Want to Fight Tonight)”",
+   "link": "https://pitchfork.com/story/asobi-seksu-announces-20th-anniversary-edition-of-citrus/",
+   "pubDate": "2026-12-08T17:18:06.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1830a251c0da93673ef911/master/pass/Asobi%20Seksu%20crop.png",
+   "_tipo": "int"
+  },
+  {
+   "title": "Mariah Carey to Sing National Anthem at Super Bowl 2027",
+   "description": "John Legend and Lainey Wilson will round out the pre-game performances before Jay-Z’s halftime show",
+   "link": "https://pitchfork.com/story/mariah-carey-to-sing-national-anthem-at-super-bowl-2027/",
+   "pubDate": "2026-12-08T16:41:14.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b181572754b7094fcaab997/master/pass/Mariah-Carey.jpeg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Phoebe Bridgers Says Cameron Winter Is “Jesus Christ on Earth”",
+   "description": "Also, she has no plans to kill her friends",
+   "link": "https://pitchfork.com/story/phoebe-bridgers-says-cameron-winter-is-jesus-christ-on-earth/",
+   "pubDate": "2026-12-08T16:37:05.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b181b4351c0da93673ef895/master/pass/MixCollage-08-Dec-2026-09-58-AM-5544.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Beck Lines Up 2027 Tour",
+   "description": "More North American dates behind Ride Lonesome include New York and L.A. shows",
+   "link": "https://pitchfork.com/story/beck-lines-up-2027-tour/",
+   "pubDate": "2026-12-08T16:36:10.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b183167d0e64860184615e3/master/pass/beck-2027-tour.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "NewJeans to Continue as a Duo After Label Fallout",
+   "description": "The band’s label (and perpetual antagonist) ADOR says Haerin and Hyein will release an album in 2027",
+   "link": "https://pitchfork.com/story/newjeans-to-continue-as-a-duo-after-label-fallout/",
+   "pubDate": "2026-12-08T15:29:11.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b182131697129720b548f30/master/pass/newjeans-new-album-duo-2027.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Carly Rae Jepsen’s “Run Away With Me” Makes Hot 100 Debut Thanks to GTA VI",
+   "description": "\"Take us to the feeling” —Vice City Council",
+   "link": "https://pitchfork.com/story/carly-rae-jepsens-run-away-with-me-makes-hot-100-debut-thanks-to-gta-vi/",
+   "pubDate": "2026-12-08T14:12:01.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b0c9785a4cbb93337a2aa45/master/pass/GettyImages-2304051122.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "FKA twigs Is the Best Part of Don Toliver’s “Vogue” Video",
+   "description": "She vogues in it, of course",
+   "link": "https://pitchfork.com/story/fka-twigs-is-the-best-part-of-don-tolivers-vogue-video/",
+   "pubDate": "2026-12-07T23:03:26.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1734a5be75b380edac9e5c/master/pass/Screenshot%202026-12-07%20at%205.27.56%E2%80%AFPM.png",
+   "_tipo": "int"
+  },
+  {
+   "title": "Britney Spears Isn’t Crying a River Over Justin Timberlake’s Doc",
+   "description": "The star took a cheeky jab at her ex's series with a choice excerpt from her memoir, The Woman in Me",
+   "link": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-doc-memoir-excerpt-1235675009/",
+   "pubDate": "2026-12-12T02:01:16.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Gotye Sues Doechii in $10 Million Lawsuit Over Alleged Unauthorized ‘Anxiety’ Sample",
+   "description": "The lawsuit claims Doechii and her label haven’t paid for the “extensive” use of “Somebody That I Used to Know” in her 2025 smash hit",
+   "link": "https://www.rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684/",
+   "pubDate": "2026-12-11T20:57:26.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Cher Drops California Conservatorship Bid for Elijah Blue Allman",
+   "description": "Elijah’s half-brothers, Chaz Bono and Devon Allman, previously were nominated to act as his co-guardians in New Hampshire, where Elijah is facing criminal charges",
+   "link": "https://www.rollingstone.com/music/music-news/cher-drops-conservatorship-bid-for-elijah-blue-allman-1235674495/",
+   "pubDate": "2026-12-11T19:37:33.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Dead Man’s Bones Reflect on Aging on New Ballad ‘Blue Light’",
+   "description": "Ryan Gosling and Zach Shields share second new song after surprise return following 17-year hiatus",
+   "link": "https://www.rollingstone.com/music/music-news/dead-mans-bones-new-song-blue-light-ryan-gosling-1235674499/",
+   "pubDate": "2026-12-11T17:21:41.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "See Brandi Carlile Cover the ‘Friends’ Theme Song on ‘NBC 100’ Special",
+   "description": "Carlile, alongside bandmates Tim and Phil Hanseroth, performed a harmony-laden cover of “I’ll Be There for You” at the network’s centennial celebration",
+   "link": "https://www.rollingstone.com/music/music-news/brandi-carlile-covers-friends-theme-ill-be-there-for-you-1235674371/",
+   "pubDate": "2026-12-11T15:50:32.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Hear the Weeknd and Justice’s ‘GTA VI’ Song ‘My Only Vice’ Outside of Vice City",
+   "description": "Singer also duets with Michael McDonald on GTA VI’s “Starting From Zero” at The Game Awards",
+   "link": "https://www.rollingstone.com/music/music-news/the-weeknd-justice-gta-vi-song-my-only-vice-1235674269/",
+   "pubDate": "2026-12-11T14:54:16.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Imagine Dragons Team Up With Lil Baby on Superman-Inspired Single ‘Don’t Forget Where You Came From’",
+   "description": "The thrashing track was written for the forthcoming DC Comics video game Injustice 3",
+   "link": "https://www.rollingstone.com/music/music-news/imagine-dragons-lil-baby-dont-forget-where-you-came-from-1235674214/",
+   "pubDate": "2026-12-11T09:16:06.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Janet Jackson Defends Justin Timberlake, Says They Were ‘Treated Unfairly’ After Super Bowl",
+   "description": "Jackson refused to discuss the controversial \"wardrobe malfunction\" directly in new Apple TV+ documentary series Timberlake",
+   "link": "https://www.rollingstone.com/music/music-news/justin-timberlake-janet-jackson-super-bowl-timberlake-doc-1235673827/",
+   "pubDate": "2026-12-11T03:26:01.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Justin Timberlake Says Finding Out Britney Spears Cheated ‘Stunted’ Him",
+   "description": "Timberlake and Spears famously dated from 1999 to 2002",
+   "link": "https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-breakup-cheating-1235673516/",
+   "pubDate": "2026-12-11T02:59:27.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "John Mayer Announces His Father’s Death at 99: ‘I Miss Him Already’",
+   "description": "In a moving tribute to Richard Mayer, the singer wrote, “the greatest honor I’ll ever know is that I was able to help take care of my father in his later years, along with my siblings”",
+   "link": "https://www.rollingstone.com/music/music-news/john-mayer-father-richard-mayer-death-1235674113/",
+   "pubDate": "2026-12-11T02:58:54.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Fyre Festival to return in 2027 with Andy King but not Billy McFarland",
+   "description": "\"History doesn’t have to repeat itself. New team, new story\"\nThe post Fyre Festival to return in 2027 with Andy King but not Billy McFarland appeared first on NME.",
+   "link": "https://www.nme.com/news/music/fyre-festival-to-return-in-2027-with-andy-king-but-not-billy-mcfarland-3978657",
+   "pubDate": "2026-12-11T17:33:04.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/12/FyreFestivalAndyKingBillyMcFarland-news-story.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Janet Jackson says Justin Timberlake was “treated very unfairly” after Super Bowl controversy",
+   "description": "\"He didn’t deserve that. Neither did I\"\nThe post Janet Jackson says Justin Timberlake was “treated very unfairly” after Super Bowl controversy appeared first on NME.",
+   "link": "https://www.nme.com/news/music/janet-jackson-says-justin-timberlake-was-treated-unfairly-super-bowl-controversy-3978628",
+   "pubDate": "2026-12-11T16:36:32.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/12/JustinTimberlakeJanetJacksonSuperBowlHalftimeshow-news-story.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Olivia Rodrigo on her friendship with The Cure’s Robert Smith: “He sends me pictures of his sheep”",
+   "description": "The singer said Smith signs off his emails with \"Aloha\" and types in all caps\nThe post Olivia Rodrigo on her friendship with The Cure’s Robert Smith: “He sends me pictures of his sheep” appeared first on NME.",
+   "link": "https://www.nme.com/news/music/olivia-rodrigo-on-friendship-with-the-cures-robert-smith-sheep-pictures-3978620",
+   "pubDate": "2026-12-11T14:07:20.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2025/12/TheCureRobertSmith-Olivia-Rodrigo.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Charli XCX says Madonna collab “inspired me to start getting back into the studio with other artists again”",
+   "description": "\"That’s what I’ve been doing for the past few months,\" said the pop star as she looked to 2027, while also responding to her Grammy nominations and being \"memed\" at the MTV VMAs\nThe post Charli XCX says Madonna collab “inspired me to start getting back into the studio with other artists again” appeared first on NME.",
+   "link": "https://www.nme.com/news/charli-xcx-says-madonna-collab-inspired-her-to-get-in-studio-with-other-artists-3978606",
+   "pubDate": "2026-12-11T12:42:51.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/05/charli_xcx_press.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "BRITs 2027: Take That to be honoured with Outstanding Contribution To Music award",
+   "description": "The trio will also perform live at next year's ceremony\nThe post BRITs 2027: Take That to be honoured with Outstanding Contribution To Music award appeared first on NME.",
+   "link": "https://www.nme.com/news/music/brits-2027-take-that-to-be-honoured-with-outstanding-contribution-to-music-award-3978586",
+   "pubDate": "2026-12-11T11:31:25.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2025/09/TakeThatTheCircusLive-tour-news.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Watch Queens Of The Stone Age play ‘I Was A Teenage Hand Model’ for the first time since 2011",
+   "description": "The band took to the stage for an intimate charity gig in Australia last night (Thursday December 10)\nThe post Watch Queens Of The Stone Age play ‘I Was A Teenage Hand Model’ for the first time since 2011 appeared first on NME.",
+   "link": "https://www.nme.com/news/music/watch-queens-of-the-stone-age-play-i-was-a-teenage-hand-model-for-first-time-since-2011-3978568",
+   "pubDate": "2026-12-11T10:41:57.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2025/06/NMEAR_NME-GLASTO-2023-QUEENS-OF-THE-STONE-AGE-LIVE-6-PHOTO-CREDIT-ANDY-FORD@2000x1270.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Lady Gaga will star in ‘The Witcher 4’ opposite ‘Harry Potter’ actor Matthew Lewis",
+   "description": "\"Beneath this regal facade, a dark and savage monster lurks\"\nThe post Lady Gaga will star in ‘The Witcher 4’ opposite ‘Harry Potter’ actor Matthew Lewis appeared first on NME.",
+   "link": "https://www.nme.com/news/gaming-news/lady-gaga-witcher-4-role-aurelia-harry-potter-matthew-lewis-release-date-3978572",
+   "pubDate": "2026-12-11T10:39:03.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/12/Lady-Gaga-The-Witcher-4.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Watch Sam Fender join Aaron Rowe on stage in London",
+   "description": "\"Ahhh lads what a buzz\"\nThe post Watch Sam Fender join Aaron Rowe on stage in London appeared first on NME.",
+   "link": "https://www.nme.com/news/music/watch-sam-fender-join-aaron-rowe-on-stage-in-london-3978557",
+   "pubDate": "2026-12-11T10:06:25.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/01/NMEAR_NME-READING-2023-SAM-FENDER-LIVE-ANDY-FORD-8@2000x1270.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Tributes paid after ‘American Pie’ legend Don McLean dies, aged 81: “A sublime talent”",
+   "description": "A statement on his social media praised the artist's \"timeless music, and enduring legacy\"\nThe post Tributes paid after ‘American Pie’ legend Don McLean dies, aged 81: “A sublime talent” appeared first on NME.",
+   "link": "https://www.nme.com/news/music/tributes-paid-after-american-pie-legend-don-mclean-dies-aged-81-3978537",
+   "pubDate": "2026-12-11T09:04:47.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/12/DonMcLean-news-story.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Lindsey Buckingham signs to Secretly Canadian for new solo album – coming in 2027",
+   "description": "\"The aim in my work has always been to take risks, to keep moving forward, and to keep growing as an artist\"\nThe post Lindsey Buckingham signs to Secretly Canadian for new solo album – coming in 2027 appeared first on NME.",
+   "link": "https://www.nme.com/news/music/lindsey-buckingham-signs-to-secretly-canadian-new-solo-album-in-2027-3978491",
+   "pubDate": "2026-12-10T17:30:52.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/12/LindseyBuckinghamsignstoSecretlyCanadiannewalbum-news-story.jpg",
+   "_tipo": "int"
+  }
+ ]
+}
