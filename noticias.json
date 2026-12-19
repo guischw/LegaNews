@@ -1,0 +1,763 @@
+{
+ "geradoEm": "2026-12-19T08:35:36.427Z",
+ "fontes": [
+  {
+   "url": "https://portalpopline.com.br/feed/",
+   "tipo": "br",
+   "ok": true,
+   "itens": 10
+  },
+  {
+   "url": "https://rollingstone.uol.com.br/feed/",
+   "tipo": "br",
+   "ok": true,
+   "itens": 10
+  },
+  {
+   "url": "https://www.vagalume.com.br/news/index.xml",
+   "tipo": "br",
+   "ok": true,
+   "itens": 25
+  },
+  {
+   "url": "https://pitchfork.com/rss/news/",
+   "tipo": "int",
+   "ok": true,
+   "itens": 25
+  },
+  {
+   "url": "https://www.rollingstone.com/music/music-news/feed/",
+   "tipo": "int",
+   "ok": true,
+   "itens": 10
+  },
+  {
+   "url": "https://www.nme.com/news/music/feed",
+   "tipo": "int",
+   "ok": true,
+   "itens": 10
+  }
+ ],
+ "itens": [
+  {
+   "title": "BTS: Cinesystem transmite show de Jacarta ao vivo nos cinemas",
+   "description": "(Foto: X @BTS_Army)\nA rede Cinesystem transmitirá ao vivo o show do BTS em Jacarta, na Indonésia, em 21 multiplexes brasileiros, no dia 29 de dezembro, às 14h.",
+   "link": "https://portalpopline.com.br/bts-cinesystem-transmite-show-de-jacarta-ao-vivo-nos-cinemas/",
+   "pubDate": "2026-12-18T20:45:07.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/10/bts-santiago-scaled.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Roberto Medina promete surpreender com GRANDES NOMES no The Town 2027",
+   "description": "(Foto: Divulgação)\nApós esgotar o The Town Card em 87 minutos, a organização comemora o sucesso da edição de 2027 com Slipknot, Bon Jovi e Calvin Harris, novo Palco Skyline e ingressos Pista Premium e Área VIP.",
+   "link": "https://portalpopline.com.br/roberto-medina-promete-surpreender-com-grandes-nomes-no-the-town-2027/",
+   "pubDate": "2026-12-18T20:23:55.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/the-town-skyline.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Música nova da Anitta! Ouça “El Gato”, gravada para filme mexicano",
+   "description": "(Foto: Divulgação)\nAnitta lançou \"El Gato\", música em espanhol que integra a trilha do filme mexicano \"Campeón Gabacho\", de Jonás Cuarón. A trilha completa chega às plataformas em 15 de janeiro.",
+   "link": "https://portalpopline.com.br/anitta-lanca-el-gato-trilha-sonora-filme-mexicano/",
+   "pubDate": "2026-12-18T19:45:01.000Z",
+   "thumbnail": "https://portalpopline.com.br/wp-content/uploads/2026/07/equilibrivm-part-ii-fas-especulam-feats-album-anitta.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Katy Perry no Rio: convidados só descobrirão local da gravação horas antes",
+   "description": "(Foto: Divulgação)\nForça-tarefa foi montada para evitar vazamentos na gravação do especial de Katy Perry para a TV Globo, e convidados só saberão o local no sábado (19/12). A exibição está marcada para segunda (21/12).",
+   "link": "https://portalpopline.com.br/katy-perry-rio-local-gravacao-horas-antes/",
+   "pubDate": "2026-12-18T19:30:54.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/katy-perry-globo.jpeg",
+   "_tipo": "br"
+  },
+  {
+   "title": "2027 será o ano de músicas novas de Beyoncé e Adele, revela site",
+   "description": "(Fotos: Divulgação)\nSony Music em festa: Beyoncé e Adele preparam lançamentos para o próximo ano. Saiba detalhes dos projetos musicais das cantoras!",
+   "link": "https://portalpopline.com.br/2027-musicas-novas-beyonce-adele/",
+   "pubDate": "2026-12-18T18:58:04.000Z",
+   "thumbnail": "https://portalpopline.com.br/wp-content/uploads/2026/02/Design-sem-nome-2026-02-18T132229.668.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Quem é MC Marsha, que participa de “Bate Coxa”, novo hit de Pedro Sampaio",
+   "description": "Crédito: Reprodução/Instagram\nMC Marsha, funkeira de 22 anos de Duque de Caxias (RJ), é a voz do refrão de \"Bate Coxa\", de Pedro Sampaio. Ela vai se apresentar no Réveillon de Copacabana ao lado dele",
+   "link": "https://portalpopline.com.br/quem-e-mc-marsha-bate-coxa-pedro-sampaio/",
+   "pubDate": "2026-12-18T18:56:58.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/mc-marsha-pedro-sampaio-bate-coxa.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Camila Cabello promete “muitas coisas boas” para 2027",
+   "description": "(Foto: X @camila_cabello)\nCamila Cabello enviou uma newsletter aos fãs, agradeceu o apoio e prometeu \"muitas coisas boas\" para 2027, após um 2026 de pausa na carreira e poucas novidades.",
+   "link": "https://portalpopline.com.br/camila-cabello-promete-muitas-coisas-boas-para-2027/",
+   "pubDate": "2026-12-18T18:20:01.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/camila-cabello-newsletter.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Xuxa no Maracanã: descubra show de abertura e participações especiais",
+   "description": "(Foto: Divulgação / 30e)\nO show de Xuxa no Maracanã, marcado para domingo (20/12), terá elenco maior que o da turnê, com show de abertura de drag queens e participações de mais Paquitas originais.",
+   "link": "https://portalpopline.com.br/xuxa-maracana-show-de-abertura-participacoes-especiais/",
+   "pubDate": "2026-12-18T17:07:35.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/xuxa-show-dourada.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Diretor fala sobre show da Xuxa no Maracanã: “Uma tensão diferente” (EXCLUSIVO)",
+   "description": "(Foto: YouTube / Xuxa)\nXuxa se apresenta no Maracanã neste domingo (20/12) com a turnê \"O Último Voo da Nave\", transmitida ao vivo pelo Multishow e pelo Globoplay e depois exibida em especial na TV Globo.",
+   "link": "https://portalpopline.com.br/diretor-show-xuxa-maracana-tensao-diferente/",
+   "pubDate": "2026-12-18T16:29:38.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/xuxa-kley-tarcitano-scaled.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Ronaldinho Gaúcho lança álbum “Verão com R10” com Wanessa Camargo, Natanzinho Lima e mais",
+   "description": "Crédito: Divulgação\nRonaldinho Gaúcho lançou o álbum \"Verão com R10\", com 20 faixas que misturam ritmos brasileiros e participações de Wanessa Camargo, Natanzinho Lima e outros artistas.",
+   "link": "https://portalpopline.com.br/ronaldinho-gaucho-album-verao-com-r10/",
+   "pubDate": "2026-12-18T15:57:45.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/ronaldinho-gaucho-r10-1.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Todos os personagens da Marvel presentes em ‘Vingadores: Doutor Destino’",
+   "description": "Filme apresenta a tão aguardada reunião dos Vingadores, do Quarteto Fantástico e dos X-Men contra o Doutor Destino, interpretado por Robert Downey Jr., o antigo Homem de Ferro\nO post Todos os personagens da Marvel presentes em ‘Vingadores: Doutor Destino’ apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/cinema/todos-os-personagens-da-marvel-presentes-em-vingadores-doutor-destino/",
+   "pubDate": "2026-12-18T22:07:15.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/12/Todos-os-personagens-da-Marvel-presentes-em-Vingadores-Doutor-Destino-DivulgacaoMarvel-Studios-8-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Lou Reed é incluído postumamente no Hall da Fama dos Compositores",
+   "description": "O artista, que foi duas vezes incluído no Hall da Fama do Rock and Roll e faleceu em 2013, será homenageado em uma cerimônia do Hall da Fama dos Compositores em 2027\nO post Lou Reed é incluído postumamente no Hall da Fama dos Compositores apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/musica/lou-reed-e-incluido-postumamente-no-hall-da-fama-dos-compositores/",
+   "pubDate": "2026-12-18T21:00:00.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/11/Lou-Reed-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Sotam escolhe 5 músicas para dedicar à pessoa por quem você está apaixonado",
+   "description": "Rapper paulistano reúne faixas de diferentes estilos em seleção especial e explica a história por trás de sua própria composição romântica \nO post Sotam escolhe 5 músicas para dedicar à pessoa por quem você está apaixonado apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/musica/sotam-escolhe-5-musicas-para-dedicar-a-pessoa-por-quem-voce-esta-apaixonado/",
+   "pubDate": "2026-12-18T20:49:56.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/12/sotam-rolling-stone-kadusoares-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "‘Você diria isso ao Ben Affleck?’: Edward Norton critica resistência a Olivia Wilde em ‘O Convite’",
+   "description": "Ator afirma que cineasta e atriz enfrentou desconfiança dos financiadores por querer acumular as duas funções no longa da A24\nO post ‘Você diria isso ao Ben Affleck?’: Edward Norton critica resistência a Olivia Wilde em ‘O Convite’ apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/cinema/voce-diria-isso-ao-ben-affleck-edward-norton-critica-resistencia-a-olivia-wilde-em-o-convite/",
+   "pubDate": "2026-12-18T20:47:09.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/12/SVoce-diria-isso-ao-Ben-Affleck__-Edward-Norton-critica-resistencia-a-Olivia-Wilde-em-O-Convite-Reproducao-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Scarlett Johansson sobre cantar em ‘Ray Gunn’: ‘Intimidante’",
+   "description": "Nova animação da Netflix traz a atriz como uma cantora pop que enfrenta um escândalo que pode acabar com sua carreira\nO post Scarlett Johansson sobre cantar em ‘Ray Gunn’: ‘Intimidante’ apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/cinema/scarlett-johansson-sobre-cantar-em-ray-gunn-intimidante/",
+   "pubDate": "2026-12-18T20:25:28.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/12/Scarlett-Johansson-sobre-cantar-em-Ray-Gunn_-Intimidante-2211869171-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Justin Timberlake revela que sofreu abusos na infância: ‘Não sabia como lidar com isso’",
+   "description": "No episódio mais recente da série documental 'Timberlake', da Apple TV+, o músico alega ter sido vítima de abuso quando tinha três anos de idade\nO post Justin Timberlake revela que sofreu abusos na infância: ‘Não sabia como lidar com isso’ apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/musica/justin-timberlake-revela-que-sofreu-abusos-na-infancia-nao-sabia-como-lidar-com-isso/",
+   "pubDate": "2026-12-18T20:18:56.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/11/Serie-documental-de-Justin-Timberlake-ganha-previa-e-data-de-estreia-DivulgacaoApple-TV-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "‘Wicker’, filme com os polêmicos mamilos de vime de Alexander Skarsgård, ganha data de estreia no Brasil",
+   "description": "Novidade, que ainda conta com Olivia Colman (A Favorita) e Peter Dinklage (Game of Thrones), chamou a atenção pela anatomia fora do comum do personagem de Skarsgård\nO post ‘Wicker’, filme com os polêmicos mamilos de vime de Alexander Skarsgård, ganha data de estreia no Brasil apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/cinema/wicker-filme-com-alexander-skarsgard-ganha-data-de-estreia-no-brasil/",
+   "pubDate": "2026-12-18T20:05:30.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/12/Wicker-filme-com-os-polemicos-mamilos-de-vime-de-Alexander-Skarsgard-ganha-data-de-estreia-no-Brasil-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Maskavo revisita 25 anos de história, amor ao reggae e boas vibrações: ‘A energia permanece a mesma’",
+   "description": "Em entrevista à RS, Marceleza e Prata refletem sobre a consolidação da carreira da banda com o álbum ‘Já’ (2000) e o processo de dar nova vida a canções antigas \nO post Maskavo revisita 25 anos de história, amor ao reggae e boas vibrações: ‘A energia permanece a mesma’ apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/musica/maskavo-revisita-25-anos-de-historia-amor-ao-reggae-e-boas-vibracoes-a-energia-permanece-a-mesma/",
+   "pubDate": "2026-12-18T20:04:11.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/12/IMG_9786-406x228.png",
+   "_tipo": "br"
+  },
+  {
+   "title": "‘Duna: Parte Três’ pode ser banido da China após controvérsia com Dalai Lama",
+   "description": "Declaração de figurinista sobre manto usado por Timothée Chalamet teria ultrapassado uma 'linha vermelha' para autoridades chinesas\nO post ‘Duna: Parte Três’ pode ser banido da China após controvérsia com Dalai Lama apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/cinema/duna-parte-tres-pode-ser-banido-da-china-apos-controversia-com-dalai-lama/",
+   "pubDate": "2026-12-18T19:54:45.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/12/Duna-Parte-Tres-tem-sessoes-canceladas-na-China-apos-controversia-com-Dalai-Lama-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Geneviève Bujold, de ‘Gêmeos – Mórbida Semelhança’ e ‘Ana dos Mil Dias’, morre aos 84 anos",
+   "description": "Atriz canadense foi indicada ao Oscar por interpretar Ana Bolena em Ana dos Mil Dias, drama histórico de 1969 \nO post Geneviève Bujold, de ‘Gêmeos – Mórbida Semelhança’ e ‘Ana dos Mil Dias’, morre aos 84 anos apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/cinema/genevieve-bujold-de-gemeos-morbida-semelhanca-e-ana-dos-mil-dias-morre-aos-84-anos/",
+   "pubDate": "2026-12-18T19:44:32.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/12/Genevieve-Bujold-de-Gemeos-Morbida-Semelhanca-e-Ana-dos-Mil-Dias-morre-aos-84-anos-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Fiuk anuncia novo filme adulto e grava com \"Megan Fox brasileira\" ",
+   "description": "Depois da estreia com Andressa Urach, artista anuncia Ester Muniz em novo episódio; influenciadoras de até 60 anos também querem gravar com ele",
+   "link": "https://www.vagalume.com.br/news/2026/12/19/fiuk-anuncia-novo-filme-adulto-e-grava-com-megan-fox-brasileira.html",
+   "pubDate": "2026-12-19T08:15:00.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58308-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Voz de temas de \"Demon Slayer\" e \"Sword Art Online\", LiSA fará primeiro show no Brasil",
+   "description": "Cantora japonesa indicada ao Grammy é a primeira atração do Japão confirmada no Anime Friends 2027, em São Paulo",
+   "link": "https://www.vagalume.com.br/news/2026/12/19/voz-de-temas-de-demon-slayer-e-sword-art-online-lisa-fara-primeiro-show-no-brasil.html",
+   "pubDate": "2026-12-19T04:04:33.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58306-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Justin Timberlake revela abuso sexual sofrido aos 3 anos em creche de igreja",
+   "description": "No terceiro episódio da série documental \"Timberlake\", o cantor e os pais relembram o caso que abalou a família",
+   "link": "https://www.vagalume.com.br/news/2026/12/19/justin-timberlake-revela-abuso-sexual-sofrido-aos-3-anos-em-creche-de-igreja.html",
+   "pubDate": "2026-12-19T03:56:33.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58305-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Jorge e Mateus desistem do Festival Virada Salvador após cancelamentos em Recife e Fortaleza",
+   "description": "Segundo a Prefeitura de Salvador, a dupla alegou ajustes de agenda e organização; nova atração deve ser anunciada na próxima semana",
+   "link": "https://www.vagalume.com.br/news/2026/12/19/jorge-e-mateus-desistem-do-festival-virada-salvador-apos-cancelamentos-em-recife-e-fortaleza.html",
+   "pubDate": "2026-12-19T03:53:26.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58304-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Anitta entra na trilha de filme produzido por Alfonso Cuarón com \"El Gato\". Ouça!",
+   "description": "Faixa mistura reggaeton e ritmos brasileiros e faz parte de \"Campeón Gabacho\", longa sobre um imigrante mexicano que tenta a sorte no boxe em Nova York",
+   "link": "https://www.vagalume.com.br/news/2026/12/18/anitta-entra-na-trilha-de-filme-produzido-por-alfonso-cuaron-com-el-gato-ouca.html",
+   "pubDate": "2026-12-18T19:28:28.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58303-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Jack Black fala em se aposentar e já tem destino: \"Mai Tais em Barbados\"",
+   "description": "Ator e vocalista do Tenacious D, de 57 anos, contou o plano ao lado de Kevin Hart, mas deixou uma brecha para voltar ao cinema",
+   "link": "https://www.vagalume.com.br/news/2026/12/18/jack-black-fala-em-se-aposentar-e-ja-tem-destino-mai-tais-em-barbados.html",
+   "pubDate": "2026-12-18T17:22:18.000Z",
+   "thumbnail": "",
+   "_tipo": "br"
+  },
+  {
+   "title": "C6 Fest 2027 revela line-up completo com Alabama Shakes, Justice e a volta de Beth Gibbons",
+   "description": "Quinta edição do festival reúne 30 atrações entre 20 e 23 de maio, no Parque Ibirapuera; veja a programação dia a dia e quanto custam os ingressos",
+   "link": "https://www.vagalume.com.br/news/2026/12/18/c6-fest-2027-revela-line-up-completo-com-alabama-shakes-justice-e-a-volta-de-beth-gibbons.html",
+   "pubDate": "2026-12-18T17:21:30.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58301-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Justin Timberlake diz sentir que Britney Spears usou a história do aborto \"como arma\" contra ele",
+   "description": "Na série documental \"Timberlake\", o cantor rebate a versão que a ex contou no livro \"The Woman in Me\" e diz que os dois decidiram juntos",
+   "link": "https://www.vagalume.com.br/news/2026/12/18/justin-timberlake-diz-sentir-que-britney-spears-usou-a-historia-do-aborto-como-arma-contra-ele.html",
+   "pubDate": "2026-12-18T17:12:40.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58300-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Pain of Salvation e Soen farão noite de metal progressivo sueco em São Paulo antes do Bangers",
+   "description": "Show completo das duas bandas, em 22 de abril de 2027, na Audio, integra a Bangers Week; ingressos já estão à venda",
+   "link": "https://www.vagalume.com.br/news/2026/12/18/pain-of-salvation-e-soen-farao-noite-de-metal-progressivo-sueco-em-sao-paulo-antes-do-bangers.html",
+   "pubDate": "2026-12-18T17:11:46.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58299-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Tinashe critica pop \"emburrecido\" e tem \"Popstar\" eleito o melhor álbum de 2026 pelo Guardian",
+   "description": "Cantora conta que o disco nasceu para ser curto, explica a fama como \"síndrome do impostor\" e rejeita a lógica do TikTok",
+   "link": "https://www.vagalume.com.br/news/2026/12/18/tinashe-critica-pop-emburrecido-e-tem-popstar-eleito-o-melhor-album-de-2026-pelo-guardian.html",
+   "pubDate": "2026-12-18T17:11:13.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58298-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Banda que já teve integrante do Turnstile, Angel Du$t é a primeira atração do NDP Fest III em SP",
+   "description": "Grupo de Baltimore abre turnê pela América Latina em 6 de março de 2027, no Espaço Usine; ingressos já estão à venda",
+   "link": "https://www.vagalume.com.br/news/2026/12/18/banda-que-ja-teve-integrante-do-turnstile-angel-dust-e-a-primeira-atracao-do-ndp-fest-iii-em-sp.html",
+   "pubDate": "2026-12-18T15:26:33.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58297-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Roberto Carlos adia show em São Paulo por problema de saúde. Confira a nova data!",
+   "description": "Apresentação no Ginásio do Corinthians passa para terça-feira (22). Show em Caraguatatuba no domingo depende da recuperação do Rei",
+   "link": "https://www.vagalume.com.br/news/2026/12/18/roberto-carlos-adia-show-em-sao-paulo-por-problema-de-saude-confira-a-nova-data.html",
+   "pubDate": "2026-12-18T14:32:13.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58296-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Prefeitura de Balneário Camboriú nega ter pago por busto em homenagem à Shakira",
+   "description": "Escultura feita em impressão 3D foi iniciativa de um empresário, segundo o município, no mesmo dia em que a prefeita declarou inviável o show na Praia Central",
+   "link": "https://www.vagalume.com.br/news/2026/12/18/prefeitura-de-balneario-camboriu-nega-ter-pago-por-busto-em-homenagem-a-shakira.html",
+   "pubDate": "2026-12-18T03:35:08.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58294-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Alanis Morissette anuncia segundo show em SP; veja como comprar",
+   "description": "Nova apresentação será em 19 de novembro de 2027, no Nubank Parque; pré-venda já começou e venda geral abre na segunda (21)",
+   "link": "https://www.vagalume.com.br/news/2026/12/17/alanis-morissette-anuncia-segundo-show-em-sp-veja-como-comprar.html",
+   "pubDate": "2026-12-17T21:53:50.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58293-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Fala de Erika Hilton no WME Awards vira polêmica e internautas veem indireta para Ana Castela",
+   "description": "Deputada apresentou a categoria Música Mainstream, vencida por Pitty, e não citou nomes; episódio de Barretos com Nikolas Ferreira voltou à tona",
+   "link": "https://www.vagalume.com.br/news/2026/12/17/fala-de-erika-hilton-no-wme-awards-vira-polemica-e-internautas-veem-indireta-para-ana-castela.html",
+   "pubDate": "2026-12-17T19:39:32.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58292-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Show da Shakira em BC: áudios mostram produtores falando em prisão e rombo de R$ 120 milhões",
+   "description": "Gravações divulgadas pelo Jornal Razão mostram empresários da turnê planejando deixar o projeto enquanto os ingressos do Réveillon ainda eram vendidos",
+   "link": "https://www.vagalume.com.br/news/2026/12/17/show-da-shakira-em-bc-audios-mostram-produtores-falando-em-prisao-e-rombo-de-rs-120-milhoes.html",
+   "pubDate": "2026-12-17T19:18:12.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58291-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Stray Kids lança \"Irreplaceable\", composta por três membros. Veja o clipe com letra e tradução!",
+   "description": "Faixa-título da coletânea \"SKZ-REPLAY 2026 Pt.2\", com 21 músicas, ganhou clipe na neve com os oito integrantes",
+   "link": "https://www.vagalume.com.br/news/2026/12/17/stray-kids-lanca-irreplaceable-composta-por-tres-membros-veja-o-clipe-com-letra-e-traducao.html",
+   "pubDate": "2026-12-17T17:42:08.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58290-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Beyoncé vai dividir o palco do Super Bowl com Jay-Z, reforça site",
+   "description": "Essa pode ser a terceira vez da cantora no show do intervalo do jogo mais assistido dos Estados Unidos",
+   "link": "https://www.vagalume.com.br/news/2026/12/17/beyonce-vai-dividir-o-palco-do-super-bowl-com-jay-z-reforca-site.html",
+   "pubDate": "2026-12-17T14:36:43.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58289-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Justin Trudeau revela como ele e Katy Perry se conectaram de verdade: \"Tudo se encaixou\"",
+   "description": "Ex-primeiro-ministro do Canadá contou em podcast como um amigo em comum aproximou o casal e por que a relação engrenou logo de cara",
+   "link": "https://www.vagalume.com.br/news/2026/12/17/justin-trudeau-revela-como-ele-e-katy-perry-se-conectaram-de-verdade-tudo-se-encaixou.html",
+   "pubDate": "2026-12-17T13:32:26.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58288-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Shakira no Brasil em xeque: produtoras abandonam shows e prefeitura de BC ameaça multa milionária",
+   "description": "Saída das empresas da produção nacional suspende vendas no Espírito Santo e deixa o Réveillon de Balneário Camboriú sem garantias; cancelamento ainda não foi oficializado",
+   "link": "https://www.vagalume.com.br/news/2026/12/16/shakira-no-brasil-em-xeque-produtoras-abandonam-shows-e-prefeitura-de-bc-ameaca-multa-milionaria.html",
+   "pubDate": "2026-12-17T00:53:04.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58285-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Katy Perry vem ao Brasil para gravar especial de final de ano para a Globo",
+   "description": "Cantora grava apresentação intimista no Rio neste sábado (19), sem plateia, e programa vai ao ar no início oficial do verão",
+   "link": "https://www.vagalume.com.br/news/2026/12/16/katy-perry-vem-ao-brasil-para-gravar-especial-de-final-de-ano-para-a-globo.html",
+   "pubDate": "2026-12-17T00:40:13.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58284-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Rush cancela show em Brasília e muda local em BH ",
+   "description": "Os fãs souberam das mudanças por e-mail. A Eventim já tirou a data de Brasília da página oficial da turnê Fifty Something",
+   "link": "https://www.vagalume.com.br/news/2026/12/16/rush-cancela-show-em-brasilia-e-muda-local-em-bh.html",
+   "pubDate": "2026-12-16T18:47:10.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58283-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Ex de Britney Spears, Sam Asghari manda recado a Justin Timberlake: \"Seja homem e peça desculpas\"",
+   "description": "Ex-marido da cantora cobrou o cantor e ironizou",
+   "link": "https://www.vagalume.com.br/news/2026/12/16/ex-de-britney-spears-sam-asghari-manda-recado-a-justin-timberlake-seja-homem-e-peca-desculpas.html",
+   "pubDate": "2026-12-16T18:45:31.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58282-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Em Goiânia, Maraisa se irrita e manda recado a fã insatisfeita com show: \"Se você não gosta, vaza!\"",
+   "description": "Vídeo gravado no festival Sertanejo Série A mostra a cantora pedindo que a jovem não volte às apresentações da dupla com Maiara; internautas se dividiram",
+   "link": "https://www.vagalume.com.br/news/2026/12/16/em-goiania-maraisa-se-irrita-e-manda-recado-a-fa-insatisfeita-com-show-se-voce-nao-gosta-vaza.html",
+   "pubDate": "2026-12-16T18:26:34.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58281-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Santanna rebate piada sobre sotaque nordestino no Ratinho com versos de \"Nordeste Independente\"",
+   "description": "Cantor declamou trechos do clássico gravado por Elba Ramalho depois que o humorista Rodrigo Capella disse ter dificuldade para entender os nordestinos",
+   "link": "https://www.vagalume.com.br/news/2026/12/16/santanna-rebate-piada-sobre-sotaque-nordestino-no-ratinho-com-versos-de-nordeste-independente.html",
+   "pubDate": "2026-12-16T17:57:05.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58280-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
+   "description": "Laurie Anderson, Reed’s widow, will accept the award in his stead at a ceremony early next year",
+   "link": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame/",
+   "pubDate": "2026-12-18T20:46:03.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b2565c6895cb77a873055dc/master/pass/Lou-Reed.jpeg",
+   "_tipo": "int"
+  },
+  {
+   "title": "MIKE Announces New Album Hang in There, It Gets Worse",
+   "description": "He also has a new song out with Max B",
+   "link": "https://pitchfork.com/story/mike-announces-new-album-hang-in-there-it-gets-worse/",
+   "pubDate": "2026-12-18T15:01:12.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b24754136e6bba6c6a6a5aa/master/pass/MIKEbyDreFidalgo.jpeg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Justin Timberlake Alleges Childhood Sexual Abuse by Daycare Worker",
+   "description": "“It took me a long time to sort of come to terms with what it actually was because you‘re a kid,” the singer shared in a new episode of his Apple TV docuseries Timberlake",
+   "link": "https://pitchfork.com/story/justin-timberlake-alleges-childhood-sexual-abuse-by-daycare-worker/",
+   "pubDate": "2026-12-18T14:16:17.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b252e9a58a3803874b14079/master/pass/GettyImages-2075760475.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Sex Pistols Cancel Tour After Steve Jones’ Hospitalization",
+   "description": "Having announced their final shows would go ahead, the band now says the guitarist needs more recovery time",
+   "link": "https://pitchfork.com/story/sex-pistols-cancel-tour-after-steve-jones-hospitalization/",
+   "pubDate": "2026-12-18T12:53:11.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b252bbec3e51cab7a42224c/master/pass/sex-pistols-tour-steve-jones.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Did Busta Rhymes Really Find a Secret J Dilla and D’Angelo Song?",
+   "description": "The rapper says his Grammy-nominated single “This Woman” was produced by the late Detroit beatmaker. D’Angelo’s longtime collaborators say otherwise",
+   "link": "https://pitchfork.com/story/did-busta-rhymes-really-find-a-secret-j-dilla-and-dangelo-song/",
+   "pubDate": "2026-12-17T17:31:56.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b240724097e81203d9d18d5/master/pass/GettyImages-2299986270.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Aphex Twin’s Authorized Biography Coming Next Year",
+   "description": "Quietus editor John Doran is behind Aphex Twin and the Portal to Acid Cornwall: Selected Ambient Words",
+   "link": "https://pitchfork.com/story/aphex-twins-authorized-biography-coming-next-year/",
+   "pubDate": "2026-12-17T17:17:49.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b24179568e9dd4e6e39a2f2/master/pass/aphex-twin-biography-book.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "We May Live to See a Grimes Album Called Easy Listening",
+   "description": "She says it’s “100% lo fi euphoria” as an “apology” for the “tech horror” of her forthcoming Psy Opera",
+   "link": "https://pitchfork.com/story/we-may-live-to-see-a-grimes-album-called-easy-listening/",
+   "pubDate": "2026-12-16T20:01:45.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b22e08704db838271158772/master/pass/Grimes.jpeg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Mdou Moctar Sets Solo U.S. Tour Dates",
+   "description": "Shows in the South and Midwest kick off in February",
+   "link": "https://pitchfork.com/story/mdou-moctar-sets-solo-us-tour-dates/",
+   "pubDate": "2026-12-16T17:43:00.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b22cc128b80b1c3f5f967cc/master/pass/mdou-moctar-us-tour.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Sex Pistols Guitarist Steve Jones Hospitalized",
+   "description": "The band canceled UK shows in Portsmouth and Bristol citing a “health issue”",
+   "link": "https://pitchfork.com/story/sex-pistols-guitarist-steve-jones-hospitalized/",
+   "pubDate": "2026-12-16T14:48:05.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b22a1968b80b1c3f5f966be/master/pass/sex-pistols-steve-jones.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Twisted Teens Plot 2027 European Tour",
+   "description": "New Orleans’ hardest-working garage rockers hit the road again in early June",
+   "link": "https://pitchfork.com/story/twisted-teens-plot-2027-european-tour/",
+   "pubDate": "2026-12-16T13:47:26.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b21b25f5c99273ca0539c7c/master/pass/Twisted-Teens.jpeg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Phoebe Bridgers Drops Dozens of Lost Weekend Demos",
+   "description": "Bonanza bonus album Lost Demos is out now after being gifted to concert attendees via USB sticks",
+   "link": "https://pitchfork.com/story/phoebe-bridgers-drops-dozens-of-lost-weekend-demos/",
+   "pubDate": "2026-12-16T10:56:13.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b22620e967e6fb910b9a1e9/master/pass/phoebe-bridgers-lost-demos.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Charli XCX Shortlisted for 2027 Oscars",
+   "description": "She’ll vie with the Decemberists, Damon Albarn, and, predictably, Taylor Swift for a Best Original Song nod",
+   "link": "https://pitchfork.com/story/charli-xcx-shortlisted-for-2027-oscars/",
+   "pubDate": "2026-12-15T21:12:08.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b21935d90c64fc05daac97e/master/pass/Charli-XCX.jpeg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Modest Mouse’s Isaac Brock Announces Solo Tour With Kevin Morby",
+   "description": "Mr. Brock will hit theaters across the U.S. in March",
+   "link": "https://pitchfork.com/story/modest-mouses-isaac-brock-announces-solo-tour-with-kevin-morby/",
+   "pubDate": "2026-12-15T17:02:51.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b2160ebc518f6311874ceb8/master/pass/23_03_30_ModestMouse_MexicoCity_RobinLaananen_0257FVC.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Alabama Shakes Line Up 2027 Tour",
+   "description": "Their jaunt across the American South comes with support from Riley Downing",
+   "link": "https://pitchfork.com/story/alabama-shakes-line-up-2027-tour/",
+   "pubDate": "2026-12-15T15:31:21.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b215c24c518f6311874ce34/master/pass/alabama-shakes-tour-2027.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Sophia Stel Covers Justin Bieber’s “Mistletoe”",
+   "description": "Biebs’ reggae-infused Christmas classic gets a crying-in-the-club revamp from the electro-pop artist",
+   "link": "https://pitchfork.com/story/sophia-stel-covers-justin-biebers-mistletoe/",
+   "pubDate": "2026-12-15T14:48:12.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b2150601c1defcc9cba2182/master/pass/Sophia-Stel.jpeg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Faye Wong Surprise Releases First Record in 23 Years",
+   "description": "The Cantopop singer and Chungking Express star is back with a new EP",
+   "link": "https://pitchfork.com/story/faye-wong-surprise-releases-first-record-in-23-years/",
+   "pubDate": "2026-12-15T14:30:27.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b214dc84e5fe2f14344f19e/master/pass/faye-wong-new-music-album-ep.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Oklou, MIKE, and More: This Week’s Pitchfork Selects Playlist",
+   "description": "Our weekly playlist highlights songs that our writers, editors, and contributors are listening to on repeat",
+   "link": "https://pitchfork.com/story/oklou-mike-and-more-this-weeks-pitchfork-selects-playlist/",
+   "pubDate": "2026-12-14T22:28:40.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b2028b32a044feee2cc3592/master/pass/P4K26-1214_Selects_2x1.gif",
+   "_tipo": "int"
+  },
+  {
+   "title": "Watch Elias Rønnenfelt Cover “Fairytale of New York”",
+   "description": "The Iceage frontman channeled Shane MacGowan on Danish national televition",
+   "link": "https://pitchfork.com/story/watch-elias-ronnenfelt-cover-fairytale-of-new-york/",
+   "pubDate": "2026-12-14T21:07:22.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b204f4ae424d788a3d6a570/master/pass/Elias-R%C3%B8nnenfelt-Shane-MacGowan.jpeg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Shygirl Lands First Film Score",
+   "description": "Peaches, from Hong Kong director Jenny Suen, co-stars Sophie Thatcher and Havana Rose Liu",
+   "link": "https://pitchfork.com/story/shygirl-lands-first-film-score/",
+   "pubDate": "2026-12-14T18:29:26.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b202d2a484a09329b235a1e/master/pass/Shygirl.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Rosalía Announces Lux Concert Film",
+   "description": "Coming on Christmas Eve",
+   "link": "https://pitchfork.com/story/rosalia-announces-lux-concert-film/",
+   "pubDate": "2026-12-14T14:50:15.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b200404be2239d7041a3334/master/pass/Rosalia-concert-film-lux-amazon.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Gerry Roslie, Frontman of Trailblazing Garage Rock Band the Sonics, Dies at 82",
+   "description": "The vocalist and keyboardist for the Tacoma-based group had admirers in Nirvana, the White Stripes, and LCD Soundsystem",
+   "link": "https://pitchfork.com/story/gerry-roslie-the-sonics-dies-at-82/",
+   "pubDate": "2026-12-13T18:57:28.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1ee5bfdbd46872d70085ea/master/pass/GettyImages-1222967254.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Bruce Springsteen, Mick Jagger, Michael Stipe, and Patti Smith Play NYC Show",
+   "description": "Trey Anastasio, Derek Trucks, and Susan Tedeschi also popped up at the Smith & Watt Steakhouse gig",
+   "link": "https://pitchfork.com/story/bruce-springsteen-mick-jagger-michael-stipe-and-patti-smith-play-nyc-show/",
+   "pubDate": "2026-12-13T17:04:48.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1ecfcb657d0c9eba1af8c9/master/pass/MixCollage-13-Dec-2026-12-00-PM-566.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Watch Slayyyter Bring “Crank” and “Brand New Chanel$” to Saturday Night Live",
+   "description": "In an episode that also featured Mick Jagger in drag as the Virgin Mary",
+   "link": "https://pitchfork.com/story/watch-slayyyter-bring-crank-and-brand-new-chanels-to-saturday-night-live/",
+   "pubDate": "2026-12-13T14:45:01.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1ee3d0dbd46872d70085e1/master/pass/GettyImages-2309134379.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Yo La Tengo Detail Spring 2027 Tour",
+   "description": "Experience “An Evening With Yo La Tengo” across North America in May and June",
+   "link": "https://pitchfork.com/story/yo-la-tengo-detail-spring-2027-tour/",
+   "pubDate": "2026-12-11T23:20:30.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1c34b68011902d23248d41/master/pass/Yo-La-Tengo-Ira-Kaplan.jpeg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Gotye Sues Doechii for $10 Million Over “Anxiety” Sample",
+   "description": "In a new lawsuit, the singer claims he has “not received a single dollar” from Doechii’s hit",
+   "link": "https://pitchfork.com/story/gotye-seeks-dollar10-million-from-doechii-over-anxiety-sample/",
+   "pubDate": "2026-12-11T22:17:58.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b1c6dc2d958d1a7f97d8e73/master/pass/MixCollage-11-Dec-2026-04-39-PM-407.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Rolling Stones Celebrate Keith Richards’ Birthday and His Enduring Friendship With Mick Jagger in New Video",
+   "description": "The duo played Chuck Berry's \"Beautiful Delilah\" over footage from their nearly eight-decade friendship",
+   "link": "https://www.rollingstone.com/music/music-news/rolling-stones-celebrate-keith-richards-birthday-mick-jagger-1235680081/",
+   "pubDate": "2026-12-19T05:05:40.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Niall Horan Cancels Shows in Denver, Houston, Phoenix, New Orleans, and Hartford",
+   "description": "The April and May performances were nixed from the Dinner Party tour",
+   "link": "https://www.rollingstone.com/music/music-news/niall-horan-cancels-shows-denver-houston-phoenix-hartford-1235680055/",
+   "pubDate": "2026-12-19T01:51:04.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Remember Those Empty Boxes Beyoncé Sold for $948? They’re Full of Exclusive Vinyl Records",
+   "description": "Handcrafted in Los Angeles from solid pine wood and lined with green velvet, the Bee Keeper Collector's Box arrived full of vinyl, some of which are signed and have never been pressed before",
+   "link": "https://www.rollingstone.com/music/music-news/beyonce-empty-wood-boxes-contain-exclusive-vinyl-1235679475/",
+   "pubDate": "2026-12-18T20:12:34.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Lou Reed Posthumously Named Songwriters Hall of Fame Inductee",
+   "description": "The two-time Rock & Roll Hall of Fame inductee, who died in 2013, will be honored at a Songwriters Hall of Fame ceremony in 2027",
+   "link": "https://www.rollingstone.com/music/music-news/lou-reed-songwriters-hall-of-fame-posthumous-inductee-1235679322/",
+   "pubDate": "2026-12-18T18:23:06.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Sex Pistols Cancel London Concerts Following Steve Jones’ Hospitalization",
+   "description": "Guitarist’s “doctor has told him to rest for seven to 10 days, which means that he will now not be able to perform”",
+   "link": "https://www.rollingstone.com/music/music-news/sex-pistols-cancel-london-concerts-steve-jones-recovery-1235679051/",
+   "pubDate": "2026-12-18T15:05:15.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Madonna Releases ‘School’ Remix With a Little Help From Kaytranada",
+   "description": "The Confessions II single was teased as a “taste of what’s to come”",
+   "link": "https://www.rollingstone.com/music/music-news/madonna-school-remix-kaytranada-1235678996/",
+   "pubDate": "2026-12-18T05:31:52.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Lizzo Sued by Big Freedia for Allegedly Using Her Music and Voice Without Permission",
+   "description": "Lizzo is being accused of using the hook from Freedia’s 2003 song “Gin in My System” and her voice without permission",
+   "link": "https://www.rollingstone.com/music/music-news/lizzo-sued-big-freedia-gin-in-my-system-1235678854/",
+   "pubDate": "2026-12-18T02:43:55.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Justin Timberlake Reveals He Was Abused as a Child: ‘I Didn’t Know How to Process’ It",
+   "description": "In the latest episode of Apple TV docuseries Timberlake, the musician alleges that he was the victim of abuse when he was three",
+   "link": "https://www.rollingstone.com/music/music-news/justin-timberlake-child-abuse-victim-allegations-1235676772/",
+   "pubDate": "2026-12-18T02:00:00.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Justin Timberlake Felt Britney Spears’ Abortion Story Was ‘Weaponized Against’ Him",
+   "description": "“This is something that we both agreed we’d never talk about,” the musician said in the latest episode of Apple TV docuseries Timberlake",
+   "link": "https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-abortion-memoir-hurt-him-1235676764/",
+   "pubDate": "2026-12-18T02:00:00.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Watch Elton John Bring Out Lola Young for Surprise ‘Don’t Go Breaking My Heart’ Duet in London",
+   "description": "The Rocket Man, an early champion of the “Messy” singer, welcomed Young onstage during his Spotify Billion Club concert",
+   "link": "https://www.rollingstone.com/music/music-news/elton-john-lola-young-perform-dont-go-breaking-my-heart-1235678715/",
+   "pubDate": "2026-12-17T23:47:11.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Elton John and CMAT make history with ‘Step Into Christmas’ scoring Number One after 53 years",
+   "description": "The festive classic has broken Kate Bush’s record for the longest time taken for a song to reach the top of the UK singles chart\nThe post Elton John and CMAT make history with ‘Step Into Christmas’ scoring Number One after 53 years appeared first on NME.",
+   "link": "https://www.nme.com/news/music/elton-john-cmat-history-step-into-christmas-number-one-53-years-3979381",
+   "pubDate": "2026-12-19T08:33:38.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/12/elton_cmat_officialcharts.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Grimes teases ‘Easy Listening’ – another new album of “100 per cent lo-fi euphoria” and an “apology” for the “tech horror” of ‘Psyopera’",
+   "description": "She's shared an atmospheric preview of an upcoming song \nThe post Grimes teases ‘Easy Listening’ – another new album of “100 per cent lo-fi euphoria” and an “apology” for the “tech horror” of ‘Psyopera’ appeared first on NME.",
+   "link": "https://www.nme.com/news/music/grimes-teases-easy-listening-another-new-album-of-100-per-cent-lo-fi-euphoria-and-an-apology-for-the-tech-horror-of-psyopera-3979354",
+   "pubDate": "2026-12-18T16:37:39.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/12/GrimesteasesnewalbumEasy-Listening-news-story.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Axl Rose explains viral altercation with fan, saying a “physical boundary was crossed”",
+   "description": "The incident occurred outside a hotel in Sydney, where Guns N' Roses performed earlier this week\nThe post Axl Rose explains viral altercation with fan, saying a “physical boundary was crossed” appeared first on NME.",
+   "link": "https://www.nme.com/news/music/axl-rose-explains-viral-altercation-with-fan-saying-a-physical-boundary-was-crossed-3979340",
+   "pubDate": "2026-12-18T15:38:00.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/12/AxlRoseGunsNRosesfanaltercationSydneystatement-news-story.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Coldplay’s Chris Martin debuts unreleased song ‘Every Day I Fall In Love With You’ and teases final albums at tiny London show",
+   "description": "The track has been described as a \"piano ballad\" with \"heartfelt lyrics\"\nThe post Coldplay’s Chris Martin debuts unreleased song ‘Every Day I Fall In Love With You’ and teases final albums at tiny London show appeared first on NME.",
+   "link": "https://www.nme.com/news/music/chris-martin-debuts-unreleased-coldplay-song-every-day-i-fall-in-love-with-you-teases-new-albums-3979309",
+   "pubDate": "2026-12-18T14:53:43.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2025/05/NMEAR_NME-GLASTO-2024-COLDPLAY-LIVE-11-CREDIT-ANDY-FORD@2000x1270.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "“Heartbroken” Sex Pistols and Frank Carter now cancel final shows together under doctor’s orders for Steve Jones",
+   "description": "The band said they were \"devastated\" at having to pull out of the two London dates\nThe post “Heartbroken” Sex Pistols and Frank Carter now cancel final shows together under doctor’s orders for Steve Jones appeared first on NME.",
+   "link": "https://www.nme.com/news/music/heartbroken-sex-pistols-and-frank-carter-now-cancel-final-shows-together-under-doctors-orders-for-steve-jones-3979322",
+   "pubDate": "2026-12-18T12:47:51.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2025/09/sex_pistols_carter.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Babymetal to perform live in ‘Fortnite’ this weekend",
+   "description": "‘Metal Nite’ will feature a remixed version of breakout hit ‘Gimme Chocolate!’\nThe post Babymetal to perform live in ‘Fortnite’ this weekend appeared first on NME.",
+   "link": "https://www.nme.com/news/gaming-news/babymetal-perform-live-in-fortnite-metal-nite-experience-3979323",
+   "pubDate": "2026-12-18T12:42:21.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/05/Babymetal-MEtal-Morth-press.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Keith Richards sent letter to Tony Blair encouraging Iraq invasion, declassified papers reveal",
+   "description": "\"Tony, you must now stick to yer guns!\" the Rolling Stones guitarist wrote\nThe post Keith Richards sent letter to Tony Blair encouraging Iraq invasion, declassified papers reveal appeared first on NME.",
+   "link": "https://www.nme.com/news/music/keith-richards-sent-letter-to-tony-blair-encouraging-iraq-invasion-declassified-papers-reveal-3979293",
+   "pubDate": "2026-12-18T12:00:34.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/12/TheRollingStonesKeithRichardsTonyBlairIraqinavasionletter-news-story.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Justin Timberlake reveals he was sexually abused as a toddler at daycare",
+   "description": "\"I remember this feeling of heartbreak\"\nThe post Justin Timberlake reveals he was sexually abused as a toddler at daycare appeared first on NME.",
+   "link": "https://www.nme.com/news/music/justin-timberlake-reveals-he-was-sexually-abused-as-a-toddler-at-daycare-3979271",
+   "pubDate": "2026-12-18T10:46:36.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2024/01/Justin-Timberlake-Everything_21_PR_SHOT4_2742_SRGB-1.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Watch Elton John bring out Lola Young for intimate Spotify Billions show in London",
+   "description": "The legendary songwriter broke out some of his biggest hits for the one-off show, and teased a “surprise” coming in 2027\nThe post Watch Elton John bring out Lola Young for intimate Spotify Billions show in London appeared first on NME.",
+   "link": "https://www.nme.com/news/music/watch-elton-john-bring-out-lola-young-intimate-spotify-billions-show-london-setlist-footage-3979256",
+   "pubDate": "2026-12-18T10:20:52.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/12/elton-john-spotify-billions-lola-young@2000x1270.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Michael Stipe previews new song ‘I’m The Charge’ as R.E.M. icon launches website for debut solo album",
+   "description": "\"I'm just really very excited about everything that's happening\"\nThe post Michael Stipe previews new song ‘I’m The Charge’ as R.E.M. icon launches website for debut solo album appeared first on NME.",
+   "link": "https://www.nme.com/news/music/michael-stipe-previews-new-song-im-the-charge-as-r-e-m-icon-launches-website-for-debut-solo-album-3979246",
+   "pubDate": "2026-12-18T09:56:18.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/12/MichaelStipepreviewsnewsolosongImTheChargewebsite-news-story.jpg",
+   "_tipo": "int"
+  }
+ ]
+}
