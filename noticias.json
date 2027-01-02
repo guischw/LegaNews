@@ -1,0 +1,763 @@
+{
+ "geradoEm": "2027-01-02T10:15:13.420Z",
+ "fontes": [
+  {
+   "url": "https://portalpopline.com.br/feed/",
+   "tipo": "br",
+   "ok": true,
+   "itens": 10
+  },
+  {
+   "url": "https://rollingstone.uol.com.br/feed/",
+   "tipo": "br",
+   "ok": true,
+   "itens": 10
+  },
+  {
+   "url": "https://www.vagalume.com.br/news/index.xml",
+   "tipo": "br",
+   "ok": true,
+   "itens": 25
+  },
+  {
+   "url": "https://pitchfork.com/rss/news/",
+   "tipo": "int",
+   "ok": true,
+   "itens": 25
+  },
+  {
+   "url": "https://www.rollingstone.com/music/music-news/feed/",
+   "tipo": "int",
+   "ok": true,
+   "itens": 10
+  },
+  {
+   "url": "https://www.nme.com/news/music/feed",
+   "tipo": "int",
+   "ok": true,
+   "itens": 10
+  }
+ ],
+ "itens": [
+  {
+   "title": "Os 5 álbuns de K-Pop mais aguardados para janeiro de 2027",
+   "description": "(Foto: Divulgação)\nJaneiro de 2027 já tem lançamentos confirmados no K-Pop, com álbuns de Super Junior-D&E e IU, estreia do oftheblue, comeback do ZEROBASEONE e novo mini-álbum do tripleS.",
+   "link": "https://portalpopline.com.br/5-albuns-k-pop-mais-aguardados-janeiro-2027/",
+   "pubDate": "2027-01-01T15:30:00.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/oftheblue-scaled.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Quais eram as músicas mais ouvidas do Brasil há dez anos?",
+   "description": "(Foto: Divulgação)\nO arquivo das paradas do Spotify mostra que \"Deu Onda\", de MC G15, era a música mais tocada do Brasil há dez anos. Em 1º de janeiro de 2017, o Top 10 dividia-se entre eletrônica, sertanejo e funk.",
+   "link": "https://portalpopline.com.br/quais-musicas-mais-ouvidas-brasil-ha-dez-anos/",
+   "pubDate": "2027-01-01T13:05:00.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/hear-me-now.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Alok fala sobre o Rave The World: “Sucesso hoje é dividir o palco com minha família”",
+   "description": "Crédito: Reprodução\nEm entrevista exclusiva ao POPline nos bastidores do Festival de Verão do Rio, Alok explica como turnê iniciada em 2026 conecta suas origens no Universo Paralello à nova geração da música eletrônica.",
+   "link": "https://portalpopline.com.br/alok-fala-sobre-o-rave-the-world-sucesso-hoje-e-dividir-o-palco-com-minha-familia/",
+   "pubDate": "2026-12-31T22:30:00.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/10/alok-indigenas-votacao.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Show da Virada 2027: onde assistir ao vivo e horário dos shows em Copacabana",
+   "description": "O Show da Virada 2027 acontece ao vivo nesta quinta-feira (31), na Praia de Copacabana, com transmissão na TV Globo, no Multishow e no Globoplay.",
+   "link": "https://portalpopline.com.br/show-da-virada-2027-onde-assistir-ao-vivo-horarios-copacabana/",
+   "pubDate": "2026-12-31T21:00:00.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/pedro-sampaio.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Lana Del Rey anuncia dois novos álbuns para abril de 2027; veja tracklists",
+   "description": "Crédito: Reprodução\nLana Del Rey anunciou o lançamento simultâneo dos álbuns \"Stove\" e \"You've Got A Friend\" para 16 de abril de 2027. Os discos já estão em pré-venda no site oficial da cantora.",
+   "link": "https://portalpopline.com.br/lana-del-rey-anuncia-dois-novos-albuns-abril-2027-tracklist/",
+   "pubDate": "2026-12-31T20:15:35.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/11/lana-del-rey-scaled.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Diogo Nogueira dá cantada em Ivete Sangalo: “Vontade de dar um beijo na sua boca”",
+   "description": "Crédito: Reprodução Ivete nos stories / Reprodução Prefeitura de Fortaleza\nDiogo Nogueira soltou uma cantada em Ivete Sangalo durante participação no show do Réveillon de Fortaleza. A cantora reagiu com bom humor e a troca de provocações divertiu a plateia.",
+   "link": "https://portalpopline.com.br/diogo-nogueira-brinca-cantada-ivete-sangalo/",
+   "pubDate": "2026-12-31T18:41:33.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/ivete-sangalo-diogo-nogueira-beijo-1.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Turnê “ARIRANG” do BTS fecha 2026 com 4,83 milhões de pessoas e 77 shows esgotados",
+   "description": "(Foto: X @bts_bighit)\nO BTS encerrou a agenda de 2026 da turnê \"ARIRANG\" com 4,83 milhões de espectadores em 77 shows esgotados, realizados em 30 cidades.",
+   "link": "https://portalpopline.com.br/slug-bts-turne-arirang-2026-publico-77-shows-esgotados/",
+   "pubDate": "2026-12-31T17:25:05.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/10/bts-azul.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "“Vai ser uma diva”: Prefeito dá spoiler de atração do Todo Mundo no Rio 2027",
+   "description": "Crédito: Reprodução\nPrefeito Eduardo Cavaliere adiantou que a atração do Todo Mundo no Rio em 2027 será uma diva, em meio a rumores sobre Dua Lipa e Katy Perry.",
+   "link": "https://portalpopline.com.br/prefeito-rio-spoiler-todo-mundo-no-rio-2027/",
+   "pubDate": "2026-12-31T14:42:06.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/katy-perry-dua-lipa-brasil.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Rodrigo Oliveira detalha o “Resenha das Amigas 1.0” e revela convites a Anitta, Ivete e Xuxa (EXCLUSIVO)",
+   "description": "Crédito: Divulgação\nEm entrevista ao POPline, o empresário Rodrigo Oliveira detalha os bastidores do projeto Resenha das Amigas 1.0, que reúne artistas de funk, sertanejo, pop e rap e já tem nomes como Luísa Sonza e Ludmilla confirmados.",
+   "link": "https://portalpopline.com.br/rodrigo-oliveira-resenha-das-amigas-1-0-anitta-ivete-xuxa/",
+   "pubDate": "2026-12-30T21:30:00.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/ludmilla-luisa-sonza-lexa-melody-resenha-das-amigas-1.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Festival de Verão do Rio começa nesta quarta (30): veja programação por dia",
+   "description": "Crédito: Reprodução\nO Festival de Verão do Rio começa nesta quarta-feira (30) no Museu do Amanhã e segue até 3 de janeiro de 2027, com um evento diferente por dia.",
+   "link": "https://portalpopline.com.br/festival-de-verao-do-rio-veja-programacao/",
+   "pubDate": "2026-12-30T20:03:25.000Z",
+   "thumbnail": "https://uploads.portalpopline.com.br/2026/12/festival-de-verao-do-rio-2026-27.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "O magnata bilionário do açúcar que apoia a guerra de Trump contra Cuba",
+   "description": "A aristocracia açucareira ajudou a desencadear a Revolução Cubana de 1959. Agora, alguns de seus integrantes, como Pepe Fanjul, esperam trazê-la de volta\nO post O magnata bilionário do açúcar que apoia a guerra de Trump contra Cuba apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/politica/o-magnata-bilionario-do-acucar-que-apoia-a-guerra-de-trump-contra-cuba/",
+   "pubDate": "2027-01-01T21:00:54.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/04/donald-trump-Win-McNamee-Getty-Images-foto-jornalistica-2271172154-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Pedro Pascal rebate haters que zombam do fracasso de bilheteria de seu novo filme",
+   "description": "“Não ouvi falar nada sobre você e acho que nunca vou ouvir”, disparou o ator em resposta aos trolls que o criticaram pelo desempenho de Behemoth! nas bilheterias\nO post Pedro Pascal rebate haters que zombam do fracasso de bilheteria de seu novo filme apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/noticia/pedro-pascal-rebate-haters-que-zombam-do-fracasso-de-bilheteria-de-seu-novo-filme/",
+   "pubDate": "2027-01-01T20:00:52.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2025/08/os-proximos-filmes-com-pedro-pascal-a-estrear-nos-cinemas-brasileiros-2226441774.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Adéla critica fãs invasivos após desconhecidos aparecerem na casa de sua família",
+   "description": "Cantora eslovaca revelou que parentes recebem ligações diárias de admiradores e relatou episódios de invasão de privacidade após ascensão na música\nO post Adéla critica fãs invasivos após desconhecidos aparecerem na casa de sua família apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/musica/adela-critica-fas-invasivos-apos-desconhecidos-aparecerem-na-casa-de-sua-familia/",
+   "pubDate": "2027-01-01T20:00:45.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/09/GettyImages-2288828397-scaled-e1788543575374-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "O melhor álbum de 2026, segundo o ator de Jason de ‘GTA 6’",
+   "description": "Dylan Rourke, que interpreta um dos protagonistas do jogo da Rockstar Games, compartilhou sua escolha em retrospectiva de fim de ano\nO post O melhor álbum de 2026, segundo o ator de Jason de ‘GTA 6’ apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/rs-gaming/o-melhor-album-de-2026-segundo-o-ator-de-jason-de-gta-6/",
+   "pubDate": "2027-01-01T18:00:21.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/09/jason-e-lucia-gta-6-rockstar-rolling-stone-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Os 3 melhores jogos de videogame de todos os tempos, segundo David Corenswet",
+   "description": "Ator de 'Superman' falou sobre sua relação com os jogos durante participação no podcast 'Happy Sad Confused'\nO post Os 3 melhores jogos de videogame de todos os tempos, segundo David Corenswet apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/rs-gaming/david-corenswet-revela-seus-videogames-favoritos-de-todos-os-tempos/",
+   "pubDate": "2027-01-01T17:00:13.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2025/07/nepobaby-david-corenswet-o-superman-e-neto-de-autor-de-famosa-serie-de-livros-infantis-2224103825.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Mais do que nunca, está na hora de valorizar o Roupa Nova",
+   "description": "Sexteto carioca, que anunciou sua dissolução no final de dezembro de 2026, é peça importante no cenário pop brasileiro\nO post Mais do que nunca, está na hora de valorizar o Roupa Nova apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/musica/mais-do-que-nunca-esta-na-hora-de-valorizar-o-roupa-nova/",
+   "pubDate": "2027-01-01T16:00:53.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2026/12/roupa-nova-divulgacao-rolling-stone-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Alicia Keys será a apresentadora do Grammy 2027",
+   "description": "A participação na maior noite da música acontece durante uma semana movimentada para a artista, que também se apresentará no pré-jogo do Super Bowl e lançará o novo álbum Lovers Rose, em parceria com o marido, Swizz Beatz\nO post Alicia Keys será a apresentadora do Grammy 2027 apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/musica/alicia-keys-sera-a-apresentadora-do-grammy-2027/",
+   "pubDate": "2027-01-01T15:00:36.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2023/04/alicia-keys-musica-foto_qj184422701.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Por que Apple, Netflix e outros streamings estão cancelando séries sem avisar ninguém?",
+   "description": "Levantamento do Deadline revela que ao menos dez produções lançadas em 2026 não terão novas temporadas\nO post Por que Apple, Netflix e outros streamings estão cancelando séries sem avisar ninguém? apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/tv/por-que-apple-netflix-e-outros-streamings-estao-cancelando-series-sem-avisar-ninguem/",
+   "pubDate": "2027-01-01T14:00:33.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2027/01/Por-que-Apple-Netflix-e-outros-streamings-estao-cancelando-series-sem-avisar-ninguem-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "10 principais estreias nos cinemas brasileiros em janeiro de 2027",
+   "description": "Mês terá lançamentos de diferentes gêneros, com produções nacionais, dramas premiados em festivais, suspense, terror e filmes estrelados por grandes nomes de Hollywood\nO post 10 principais estreias nos cinemas brasileiros em janeiro de 2027 apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/cinema/10-principais-estreias-nos-cinemas-brasileiros-em-janeiro-de-2027/",
+   "pubDate": "2027-01-01T13:00:43.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2027/01/10-principais-estreias-nos-cinemas-brasileiros-em-janeiro-de-2027-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "O que tem de novo na versão estendida de ‘Frankenstein’, de Guillermo del Toro?",
+   "description": "Filme adapta o clássico de Mary Shelley e traz Oscar Isaac na pele do doutor Frankenstein, cientista responsável por criar o monstro, vivido por Jacob Elordi\nO post O que tem de novo na versão estendida de ‘Frankenstein’, de Guillermo del Toro? apareceu primeiro em Rolling Stone Brasil.",
+   "link": "https://rollingstone.com.br/cinema/o-que-tem-de-novo-na-versao-estendida-de-frankenstein-de-guillermo-del-toro/",
+   "pubDate": "2027-01-01T12:00:30.000Z",
+   "thumbnail": "https://rollingstone.com.br/wp-content/uploads/2027/01/O-que-tem-de-novo-na-versao-estendida-de-Frankenstein-de-Guillermo-del-Toro-406x228.jpg",
+   "_tipo": "br"
+  },
+  {
+   "title": "Simaria para show no Réveillon e pede fim de área VIP para influencers: \"Quero o meu público perto\"",
+   "description": "Em sua volta às grandes apresentações, a cantora mandou liberar para os fãs o espaço mais em frente ao palco",
+   "link": "https://www.vagalume.com.br/news/2027/01/02/simaria-para-show-no-reveillon-e-pede-fim-de-area-vip-para-influencers-quero-o-meu-publico-perto.html",
+   "pubDate": "2027-01-02T05:30:18.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58386-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "50 hits para escutar na Festa de Ano Novo 2027!",
+   "description": "Do pop ao funk, passando por clássicos que voltaram com força, a playlist do Vagalume reúne as músicas que marcaram o ano, com letra e tradução",
+   "link": "https://www.vagalume.com.br/news/2026/12/31/50-hits-para-escutar-na-festa-de-ano-novo-2027.html",
+   "pubDate": "2026-12-31T05:43:02.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58383-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Gusttavo Lima tira a barba e novo visual divide fãs",
+   "description": "O sertanejo deixou só uma foto no perfil de 45 milhões de seguidores e os seus seguidores lembraram do começo da carreira",
+   "link": "https://www.vagalume.com.br/news/2026/12/31/gusttavo-lima-tira-a-barba-e-novo-visual-divide-fas.html",
+   "pubDate": "2026-12-31T04:06:34.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58382-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Filhos de Chris Martin e Gwyneth Paltrow viralizam e impressionam pela semelhança com os pais",
+   "description": "Irmãos de 22 e 20 anos apareceram juntos em fotos de fim de ano; ela estreou nas passarelas, ele segue o pai na música",
+   "link": "https://www.vagalume.com.br/news/2026/12/31/filhos-de-chris-martin-e-gwyneth-paltrow-viralizam-e-impressionam-pela-semelhanca-com-os-pais.html",
+   "pubDate": "2026-12-31T03:57:17.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58381-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "John Dolmayan, do System of a Down, lamenta morte de Diógenes, goleiro do Santos e fã da banda",
+   "description": "Goleiro de 25 anos morreu em acidente de lancha em Búzios. O baterista citou a tentativa do atleta de salvar a família.",
+   "link": "https://www.vagalume.com.br/news/2026/12/30/john-dolmayan-do-system-of-a-down-lamenta-morte-de-diogenes-goleiro-do-santos-e-fa-da-banda.html",
+   "pubDate": "2026-12-30T19:24:27.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58379-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Retrospectiva Vagalume 2026: Os artistas mais acessados do ano",
+   "description": "Do pop ao K-pop, as cinco posições ficaram com estrelas internacionais, e quem abre a lista viveu um ano de casamento e novas músicas",
+   "link": "https://www.vagalume.com.br/news/2026/12/30/retrospectiva-vagalume-2026-os-artistas-mais-acessados-do-ano.html",
+   "pubDate": "2026-12-30T17:26:10.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58378-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Retrospectiva Vagalume 2026: As músicas mais acessadas do ano",
+   "description": "Clássicos do rock, uma balada romântica que não sai de moda e um fenômeno do rap emo formam o top 5 das letras e traduções mais buscadas no Vagalume em 2026",
+   "link": "https://www.vagalume.com.br/news/2026/12/30/retrospectiva-vagalume-2026-as-musicas-mais-acessadas-do-ano.html",
+   "pubDate": "2026-12-30T06:46:31.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58377-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Retrospectiva Vagalume 2026: Os hits do ano",
+   "description": "Relembre as músicas que dominaram paradas, plataformas e redes sociais ao longo de 2026",
+   "link": "https://www.vagalume.com.br/news/2026/12/30/retrospectiva-vagalume-2026-os-hits-do-ano.html",
+   "pubDate": "2026-12-30T06:43:19.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58376-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Retrospectiva Vagalume 2026: As imagens do ano",
+   "description": "Relembre as fotos que viralizaram em 2026 com Lady Gaga, Bad Bunny, Shawn Mendes e Kanye West",
+   "link": "https://www.vagalume.com.br/news/2026/12/30/retrospectiva-vagalume-2026-as-imagens-do-ano.html",
+   "pubDate": "2026-12-30T06:40:00.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58372-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Retrospectiva Vagalume 2026: Os shows do ano ",
+   "description": "Do recorde de procura do BTS no Morumbis à multidão da Shakira em Copacabana, a equipe do Vagalume elegeu as apresentações que marcaram o ano no Brasil",
+   "link": "https://www.vagalume.com.br/news/2026/12/30/retrospectiva-vagalume-2026-os-shows-do-ano.html",
+   "pubDate": "2026-12-30T05:50:00.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58366-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Retrospectiva Vagalume 2026: Os momentos virais do ano",
+   "description": "Teve volta aos palcos, encontro de gerações, letra reescrita e uma virada que ninguém esperava. Relembre o que mais deu o que falar no ano",
+   "link": "https://www.vagalume.com.br/news/2026/12/30/retrospectiva-vagalume-2026-os-momentos-virais-do-ano.html",
+   "pubDate": "2026-12-30T05:45:00.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58369-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Retrospectiva Vagalume 2026: As polêmicas do ano",
+   "description": "Briga em premiação na Bahia, abertura cancelada em estádio e confusão com jogador do Flamengo: relembre os casos que dominaram as conversas",
+   "link": "https://www.vagalume.com.br/news/2026/12/30/retrospectiva-vagalume-2026-as-polemicas-do-ano.html",
+   "pubDate": "2026-12-30T05:40:00.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58367-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Retrospectiva Vagalume 2026: Quem deixou saudade",
+   "description": "De Dolly Parton a Netinho, artistas que marcaram gerações se despediram em 2026, mas deixaram canções que seguem vivas",
+   "link": "https://www.vagalume.com.br/news/2026/12/30/retrospectiva-vagalume-2026-quem-deixou-saudade.html",
+   "pubDate": "2026-12-30T05:31:45.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58375-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Retrospectiva Vagalume 2026: Os álbuns do ano",
+   "description": "Olivia Rodrigo, Madonna, RAYE e Tinashe assinaram os discos que marcaram 2026, entre recordes nas paradas, prêmios e listas de melhores do ano",
+   "link": "https://www.vagalume.com.br/news/2026/12/30/retrospectiva-vagalume-2026-os-albuns-do-ano.html",
+   "pubDate": "2026-12-30T05:26:27.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58374-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Quem é Ester Muniz, a \"Megan Fox brasileira\" e novo affair de Fiuk?",
+   "description": "A influenciadora de 23 anos tem mais de 1,5 milhão de seguidores e está entre os perfis mais procurados da Privacy",
+   "link": "https://www.vagalume.com.br/news/2026/12/29/quem-e-ester-muniz-a-megan-fox-brasileira-e-novo-affair-de-fiuk.html",
+   "pubDate": "2026-12-29T23:08:13.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58373-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Quem é a mãe? Vídeo de Kelly Key com a filha Suzanna confunde a web",
+   "description": "A cantora e a influenciadora, filha dela com Latino, entraram juntas numa trend sobre sósias e passaram de 1 milhão de curtidas em menos de um dia",
+   "link": "https://www.vagalume.com.br/news/2026/12/29/quem-e-a-mae-video-de-kelly-key-com-a-filha-suzanna-confunde-a-web.html",
+   "pubDate": "2026-12-29T16:45:04.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58371-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Nome inspirado em estrela pop? Nasce Mariah, 3ª filha de Neymar e Bruna Biancardi",
+   "description": "Bebê veio ao mundo nesta terça-feira (29), em São Paulo. Grafia do nome ganhou força no Brasil na era de ouro de Mariah Carey",
+   "link": "https://www.vagalume.com.br/news/2026/12/29/nome-inspirado-em-estrela-pop-nasce-mariah-3-filha-de-neymar-e-bruna-biancardi.html",
+   "pubDate": "2026-12-29T16:36:38.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58370-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Shakira se antecipa à Justiça brasileira em caso de plágio, mas ordem para citá-la segue pé",
+   "description": "Defesa tentou derrubar as ordens para que oficiais de justiça entreguem a citação em Salvador e Fortaleza; compositores de \"Tu Tu Tu\" contestam a procuração",
+   "link": "https://www.vagalume.com.br/news/2026/12/29/shakira-se-antecipa-a-justica-brasileira-em-caso-de-plagio-mas-ordem-para-cita-la-segue-pe.html",
+   "pubDate": "2026-12-29T15:04:32.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58368-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Ethel Cain rebate \"diss track\" de Lana Del Rey: \"A coisa mais vergonhosa que já ouvi\"",
+   "description": "Faixa vazada \"All About Ethel\" cita Ethel Cain já no primeiro verso; no Tumblr, a cantora disse que Lana \"não vai viver em lugar nenhum\" da sua discografia",
+   "link": "https://www.vagalume.com.br/news/2026/12/28/ethel-cain-rebate-diss-track-de-lana-del-rey-a-coisa-mais-vergonhosa-que-ja-ouvi.html",
+   "pubDate": "2026-12-29T02:05:53.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58365-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Guilherme, da dupla com Santiago, é picado por escorpião e precisa fazer \"bloqueio\" em hospital",
+   "description": "O sertanejo foi picado no banho, na fazenda de amigos em Santa Cruz de Goiás, e ficou seis horas em observação no centro médico da cidade",
+   "link": "https://www.vagalume.com.br/news/2026/12/28/guilherme-da-dupla-com-santiago-e-picado-por-escorpiao-e-precisa-fazer-bloqueio-em-hospital.html",
+   "pubDate": "2026-12-29T01:51:40.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58364-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "\"Resenha das Amigas 1.0\": Ludmilla, Luísa Sonza e Melody se reunirão em nova música com 18 cantoras",
+   "description": "Projeto de DG e Batidão Stronda reúne artistas de gerações e estilos diferentes; o audiovisual será gravado em 12 de janeiro, em São Paulo",
+   "link": "https://www.vagalume.com.br/news/2026/12/28/resenha-das-amigas-1-0-ludmilla-luisa-sonza-e-melody-se-reunirao-em-nova-musica-com-18-cantoras.html",
+   "pubDate": "2026-12-29T01:29:47.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58363-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Guia de shows: Confira o que vai rolar no Brasil em 2026 e 2027",
+   "description": "Agenda vem recheada, com atrações do pop ao metal pesado, além de vários festivais, como Rock in Rio, Lollapalooza, Bangers e mais!",
+   "link": "https://www.vagalume.com.br/news/2026/12/28/guia-de-shows-confira-o-que-vai-rolar-no-brasil-em-2026-e-2027.html",
+   "pubDate": "2026-12-28T18:00:00.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news54518-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Fiuk mostra bastidores de gravação com Ester Muniz: \"Trabalho bom\"",
+   "description": "Cantor e Ester Muniz, de 23 anos, aparecem juntos diante do espelho antes de gravar o segundo episódio da produção +18 dele",
+   "link": "https://www.vagalume.com.br/news/2026/12/28/fiuk-mostra-bastidores-de-gravacao-com-ester-muniz-trabalho-bom.html",
+   "pubDate": "2026-12-28T14:14:04.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58362-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Pink celebra o Natal com ex-marido e filhos em meio a divórcio",
+   "description": "Cantora posou com Carey Hart, Willow e Jameson em frente à árvore semanas depois de oficializar o fim do casamento de quase 21 anos",
+   "link": "https://www.vagalume.com.br/news/2026/12/28/pink-celebra-o-natal-com-ex-marido-e-filhos-em-meio-a-divorcio.html",
+   "pubDate": "2026-12-28T13:07:00.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58361-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Dua Lipa canta clássico natalino em pub e encara rodada de Guinness no 1º Natal de casada",
+   "description": "Cantora mostrou ceia em família, passeios ao ar livre e até uma tentativa de carregar vários copos de Guinness ao lado de Callum Turner",
+   "link": "https://www.vagalume.com.br/news/2026/12/28/dua-lipa-canta-classico-natalino-em-pub-e-encara-rodada-de-guinness-no-1-natal-de-casada.html",
+   "pubDate": "2026-12-28T12:53:02.000Z",
+   "thumbnail": "https://www.vagalume.com.br/dynimage/news58360-big.webp",
+   "_tipo": "br"
+  },
+  {
+   "title": "Ninajirachi Cancels U.S. Tour Due to Visa Issues",
+   "description": "“This has been completely out of my control and I have literally tried everything within my power,” she wrote online",
+   "link": "https://pitchfork.com/story/ninajirachi-cancels-us-tour-due-to-visa-issues/",
+   "pubDate": "2027-01-02T02:21:22.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b385e7ed437dbe6f509ab5b/master/pass/GettyImages-2272024458.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Tainy Releasing New Album Bestia Next Week",
+   "description": "Penélope Cruz narrates a trailer for the Data follow-up",
+   "link": "https://pitchfork.com/story/tainy-releasing-new-album-bestia-next-week/",
+   "pubDate": "2027-01-01T19:42:22.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b38013f468fe81a92520f95/master/pass/tainy-new-album.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Louie Pérez, Guitarist and Lyricist of Los Lobos, Dies at 73",
+   "description": "Initially a percussionist, Pérez co-founded the titanic Mexican American group alongside David Hidalgo",
+   "link": "https://pitchfork.com/story/louie-perez-guitarist-and-lyricist-of-los-lobos-dies-at-73/",
+   "pubDate": "2027-01-01T18:54:16.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b37f48fe6e89ac022906278/master/pass/los-lobos-loiue-perez.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Alicia Keys to Host 2027 Grammys",
+   "description": "Seventeen-statuette holder Keys returns after hosting in 2019 and 2020",
+   "link": "https://pitchfork.com/story/alicia-keys-to-host-2027-grammys/",
+   "pubDate": "2027-01-01T15:12:34.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b37c1acb5d497300963b563/master/pass/alicia-keys-grammys-2027.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Otto Benson Drops New Batch of Pocket Loops",
+   "description": "An ambient downtempo record is 2027’s new-year release from the NYC producer",
+   "link": "https://pitchfork.com/story/otto-benson-drops-new-batch-of-pocket-loops/",
+   "pubDate": "2027-01-01T14:26:02.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b36645416aadd1c7d2f410f/master/pass/otto-b-press-pic.jpeg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Watch SZA Bug Out in Aerobics Class in New “Scorsese Baby Daddy” Video",
+   "description": "The R&B star keeps rolling out visuals for SOS Deluxe: Lana tracks before this year ends",
+   "link": "https://pitchfork.com/story/watch-sza-bug-out-in-aerobics-class-in-new-scorsese-baby-daddy-video/",
+   "pubDate": "2026-12-31T19:37:03.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b36ae5a1e2641f889178a24/master/pass/SZA%20in%20%22Scorsese%20Baby%20Daddy%22.png",
+   "_tipo": "int"
+  },
+  {
+   "title": "Watch Underscores Dance in a Hotel Lobby in New “Innuendo (I Get U)” Video",
+   "description": "New year, more U",
+   "link": "https://pitchfork.com/story/watch-underscores-dance-in-a-hotel-lobby-in-new-innuendo-i-get-u-video/",
+   "pubDate": "2026-12-31T18:50:35.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b36a30216aadd1c7d2f4192/master/pass/Underscores%20in%20%E2%80%9CInnuendo%20(I%20Get%20U)%E2%80%9D%20(YouTube).png",
+   "_tipo": "int"
+  },
+  {
+   "title": "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend",
+   "description": "Ring in the new year by marking your calendars for April 16",
+   "link": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/",
+   "pubDate": "2026-12-31T18:17:27.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b36d21b8e9ae2716b3baa28/master/pass/20250111_CG_LDR_ALBUM_COVER_03_0217_edit.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Grouper’s Liz Harris Surprise Releases New Album Engine",
+   "description": "Operating as Nivhek, the ambient musician puts on an auto mechanic’s jumpsuit for a collection of revs, vrooms, and clangs",
+   "link": "https://pitchfork.com/story/groupers-liz-harris-surprise-releases-new-album-engine/",
+   "pubDate": "2026-12-31T17:07:08.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b368b1eefece07707008914/master/pass/Grouper,%20photo%20by%20Nina%20Corcoran.png",
+   "_tipo": "int"
+  },
+  {
+   "title": "Atlanta Rapper Lil Tony Arrested on Murder Charge",
+   "description": "Police have linked the rapper to a 2025 shooting in his hometown",
+   "link": "https://pitchfork.com/story/atlanta-rapper-lil-tony-arrested-on-murder-charge/",
+   "pubDate": "2026-12-31T15:44:06.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6a18bfeb67b26820db61de2b/master/pass/Pitchfork%20News%20Banner.png",
+   "_tipo": "int"
+  },
+  {
+   "title": "Watch Tinashe Make Popstar in New Mini-Documentary",
+   "description": "“The longer you’re in the game, the more the pressure builds to compete with what you’ve done, to beat your old shit, to do something new”",
+   "link": "https://pitchfork.com/story/watch-tinashe-make-popstar-in-new-mini-documentary/",
+   "pubDate": "2026-12-30T21:27:25.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b357184d0f1a84f5ab56628/master/pass/tinashemakingvideo.png",
+   "_tipo": "int"
+  },
+  {
+   "title": "Mazzy Star’s Suki Ewers Dies at 66",
+   "description": "The multi-instrumentalist’s death leaves Hope Sandoval as the dream-pop greats’ last surviving member",
+   "link": "https://pitchfork.com/story/mazzy-stars-suki-ewers-dies-at-66/",
+   "pubDate": "2026-12-29T20:09:29.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b33d4e1c4b4fe00a86b3931/master/pass/GettyImages-142884211.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Watch SZA and Travis Scott Drag Race Through a New “Low” Video",
+   "description": "The SOS track has a new visual to close out 2026",
+   "link": "https://pitchfork.com/story/watch-sza-drag-race-through-a-new-low-video/",
+   "pubDate": "2026-12-29T18:08:57.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b33f31fb69be957da1ec405/master/pass/IMG_2999.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Future Sued by Ex-Girlfriend Alleging Rape and Domestic Violence",
+   "description": "Brittni Mealy, Future’s former longtime partner and the mother of his son, filed the lawsuit on Christmas Eve",
+   "link": "https://pitchfork.com/story/future-sued-by-ex-girlfriend-alleging-rape-and-domestic-violence/",
+   "pubDate": "2026-12-28T16:47:56.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b3291225fd4673937a2fb1e/master/pass/GettyImages-2303231042.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Doja Cat Releases Surprise Mixtape Girljunk",
+   "description": "“enjoy my mixtape or don’t but i hope you do”",
+   "link": "https://pitchfork.com/story/doja-cat-releases-surprise-mixtape-girljunk/",
+   "pubDate": "2026-12-27T14:39:56.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b31207e30648bf3fa816318/master/pass/3000x3000bb-100%20(16).jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Frank Ocean Debuts New Song",
+   "description": "The sparse, currently untitled track features actress Taylor Russell",
+   "link": "https://pitchfork.com/story/frank-ocean-debuts-new-song/",
+   "pubDate": "2026-12-27T13:51:38.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b255f31895cb77a87305598/master/pass/frank-ocean-new-album.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "The Blue Nile’s Robert Bell Dies at 74",
+   "description": "The band’s co-founder and multi-instrumentalist met Paul Buchanan and Paul Joseph “PJ” Moore at the University of Glasgow",
+   "link": "https://pitchfork.com/story/the-blue-niles-robert-bell-dies-at-74/",
+   "pubDate": "2026-12-24T22:45:07.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b2abf94b2d54d934073450c/master/pass/GettyImages-1327644938.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Jungle Brothers’ DJ Sammy B Dies at 59",
+   "description": "The co-founder of the Native Tongues rap trio fused hip-hop, jazz, funk, and house into his unmistakable sound",
+   "link": "https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/",
+   "pubDate": "2026-12-24T22:31:32.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b2d97289593ca232e5e184d/master/pass/GettyImages-1574907169.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album",
+   "description": "“I have, like, a whole other album of tracks we did this year that need mixing so here’s to more new music in 2027!!”",
+   "link": "https://pitchfork.com/story/listen-to-dj-sabrina-the-teenage-djs-new-three-hour-album/",
+   "pubDate": "2026-12-24T17:09:26.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b2d5002a6ec2832f9c7888c/master/pass/dj-sabrina-new-album.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)",
+   "description": "Featuring 14 previously unreleased tracks",
+   "link": "https://pitchfork.com/story/listen-to-dijons-new-compilation-album-unfinished-bizness-2023ish-2025/",
+   "pubDate": "2026-12-23T22:44:32.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b2c4c48a217324af873238c/master/pass/GettyImages-2271876253.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Charli XCX Rebukes Sky Ferreira’s “Destructive” Claims Over Wuthering Heights Demo",
+   "description": "After Ferreira claimed “Chains of Love” was her demo, Charli said co-writer Justin Raisen sent her the track two years before Ferreira’s involvement",
+   "link": "https://pitchfork.com/story/charli-xcx-rebukes-sky-ferreiras-destructive-claims-over-wuthering-heights-demos/",
+   "pubDate": "2026-12-23T12:25:25.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b2bbc35769d1c563997e7d9/master/pass/charli-xcx-sky-ferreira-demos-beef.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Frost Children and Kim Petras Link Up for New EP",
+   "description": "The three-track FC vs. KP is out now",
+   "link": "https://pitchfork.com/story/frost-children-and-kim-petras-link-up-for-new-ep/",
+   "pubDate": "2026-12-22T17:26:14.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b2ab1870e6035ea6002d9e4/master/pass/unnamed%20-%202026-12-22T120459.660.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Sault Return With Surprise Album Untitled (Courage)",
+   "description": "It’s the collective’s second release of 2026",
+   "link": "https://pitchfork.com/story/sault-return-with-surprise-album-untitled-courage/",
+   "pubDate": "2026-12-22T16:30:31.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b2aa2fe110943d0ec87a781/master/pass/image%20(4).jpeg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Solange Launches A Seat at the Table Archive",
+   "description": "“Seven States” arrives with never-before-seen performance clips, photos, and rehearsal videos",
+   "link": "https://pitchfork.com/story/solange-launches-a-seat-at-the-table-archive/",
+   "pubDate": "2026-12-22T15:20:10.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b2a979b7e6ad9eef5580c26/master/pass/GettyImages-894715796.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "The Waitresses’ Chris Butler: Gwen Stefani Ripped Off “Christmas Wrapping”",
+   "description": "The artists are currently in the midst of settlement talks around Stefani’s “Shake the Snow Globe”",
+   "link": "https://pitchfork.com/story/the-waitresses-chris-butler-gwen-stefani-ripped-off-christmas-wrapping/",
+   "pubDate": "2026-12-21T20:45:28.000Z",
+   "thumbnail": "https://media.pitchfork.com/photos/6b298a29517cf966d608c5b9/master/pass/Chris-Butler-Gwen-Stefani.jpeg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Anne Hathaway Says She’s ‘So Down’ to Collaborate With Taylor Swift",
+   "description": "The pop star announced she was planning to direct her feature debut film back in 2022",
+   "link": "https://www.rollingstone.com/music/music-news/anne-hathaway-taylor-swift-collaboration-interview-1235687381/",
+   "pubDate": "2027-01-01T18:51:19.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Chappell Roan Says ‘Fun’ New Album is ‘80% Written’: ‘I’m Happy Again’",
+   "description": "The pop star called 2026 \"maybe the worst year of my life\"",
+   "link": "https://www.rollingstone.com/music/music-news/chappell-roan-new-album-80-written-fan-letter-1235687366/",
+   "pubDate": "2027-01-01T18:11:38.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "London’s New Year’s Eve Show Pays Tribute to Dolly Parton, Bonnie Tyler",
+   "description": "The annual U.K. fireworks show also included a remembrance of Michael Caine",
+   "link": "https://www.rollingstone.com/music/music-news/london-new-years-eve-dolly-parton-bonnie-tyler-tribute-1235687344/",
+   "pubDate": "2027-01-01T16:32:54.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Louis Pérez, Los Lobos’ Grammy-Winning Songwriter and Multi-Instrumentalist, Dead at 73",
+   "description": "The musician co-founded the popular Latin group, who released 17 albums, in Los Angeles in 1973",
+   "link": "https://www.rollingstone.com/music/music-news/louis-perez-los-lobos-obituary-1235687334/",
+   "pubDate": "2027-01-01T15:24:05.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Watch the Smashing Pumpkins Perform ‘1979’ on New Year’s Eve in Chicago",
+   "description": "My Chemical Romance’s Frank Iero joined the band for their hometown set",
+   "link": "https://www.rollingstone.com/music/music-news/smashing-pumpkins-perform-new-years-eve-chicago-1235685443/",
+   "pubDate": "2027-01-01T14:43:48.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Hilary Duff Closes Comeback Year With ‘What Dreams Are Made Of’ on ‘New Year’s Rockin’ Eve’",
+   "description": "The singer revisited her hit from The Lizzie Maguire Movie during the annual New Year's Eve show",
+   "link": "https://www.rollingstone.com/music/music-news/hilary-duff-new-years-rockin-eve-performance-1235685296/",
+   "pubDate": "2027-01-01T14:37:27.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Raye Closes Out the Year With Plenty of ‘Joy’ on ‘Dick Clark’s New Year’s Rockin’ Eve’",
+   "description": "The singer and songwriter's sisters Amma and Absolutely joined to perform the optimistic This Music May Contain Hope single",
+   "link": "https://www.rollingstone.com/music/music-news/raye-performs-joy-new-years-rockin-eve-1235685270/",
+   "pubDate": "2027-01-01T14:26:36.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Watch Carly Rae Jepsen Perform ‘GTA 6’ Hit ‘Run Away With Me’ for ‘New Year’s Rockin’ Eve’",
+   "description": "The musician closes out a stellar year, releasing new album Day and Night and having an older song climb the charts",
+   "link": "https://www.rollingstone.com/music/music-news/carly-rae-jepsen-performs-run-away-with-me-new-years-eve-1235685289/",
+   "pubDate": "2027-01-01T14:11:52.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Watch Lainey Wilson Ring in the New Year With ‘Just a Woman,’ ‘Ride All Night’",
+   "description": "The country star headlined Dick Clark’s New Year’s Rockin’ Eve in New York's Times Square",
+   "link": "https://www.rollingstone.com/music/music-news/lainey-wilson-performs-new-years-eve-2027-1235685638/",
+   "pubDate": "2027-01-01T13:58:33.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Alicia Keys to Host 2027 Grammys",
+   "description": "Music's Biggest Night gig arrives during busy week that will see Keys perform during Super Bowl pregame and release new album Lovers Rose with husband Swizz Beatz",
+   "link": "https://www.rollingstone.com/music/music-news/alicia-keys-2027-grammys-host-1235685964/",
+   "pubDate": "2027-01-01T05:20:00.000Z",
+   "thumbnail": "",
+   "_tipo": "int"
+  },
+  {
+   "title": "Chappell Roan says second album is “80 per cent written”: “I’m happy again”",
+   "description": "The singer reflected on what she described as \"maybe the worst year of my life\" in a New Year's Eve letter to fans\nThe post Chappell Roan says second album is “80 per cent written”: “I’m happy again” appeared first on NME.",
+   "link": "https://www.nme.com/news/music/chappell-roan-says-second-album-is-80-per-cent-written-im-happy-again-3980134",
+   "pubDate": "2027-01-02T09:23:40.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2027/01/chappell_roan_2026.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Los Lobos co-founder Louie Pérez dies aged 73",
+   "description": "He was the Grammy-winning Californian band's original drummer and principal lyricist\nThe post Los Lobos co-founder Louie Pérez dies aged 73 appeared first on NME.",
+   "link": "https://www.nme.com/news/music/los-lobos-co-founder-louie-perez-dies-aged-73-3980130",
+   "pubDate": "2027-01-02T08:34:17.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2027/01/louie_perez_loslobos.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Watch Smashing Pumpkins ring in 2027 with My Chemical Romance’s Frank Iero at hometown New Year’s Eve show",
+   "description": "The guitarist stepped in for James Iha and Kiki Wong, having been a fan of the band since 1993\nThe post Watch Smashing Pumpkins ring in 2027 with My Chemical Romance’s Frank Iero at hometown New Year’s Eve show appeared first on NME.",
+   "link": "https://www.nme.com/news/music/smashing-pumpkins-2027-my-chemical-romance-frank-iero-new-years-eve-show-3980122",
+   "pubDate": "2027-01-01T11:23:46.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2027/01/smashing_pumpkins_nye.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Lana Del Rey announces two new albums ‘Stove’ and ‘You’ve Got A Friend’",
+   "description": "Both records will arrive on the same day in April, bringing an end to her four-year wait between albums\nThe post Lana Del Rey announces two new albums ‘Stove’ and ‘You’ve Got A Friend’ appeared first on NME.",
+   "link": "https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112",
+   "pubDate": "2027-01-01T09:48:55.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2027/01/Lana_Del_Rey_Chuck_Grant.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Nirvana’s Krist Novoselic speaks out against socialism: “They just don’t remember the Soviet Union”",
+   "description": "The bassist recalled travelling through East Germany with the band days after the fall of the Berlin Wall\nThe post Nirvana’s Krist Novoselic speaks out against socialism: “They just don’t remember the Soviet Union” appeared first on NME.",
+   "link": "https://www.nme.com/news/music/nirvana-krist-novoselic-speaks-out-against-socialism-they-dont-remember-soviet-3980104",
+   "pubDate": "2026-12-31T16:39:18.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/12/krist_novoselic_2023.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Neil Young eyes return to touring in 2027 with ‘Canada United Tour’",
+   "description": "The singer-songwriter cancelled his entire UK and European tour earlier this year to take a break from the road\nThe post Neil Young eyes return to touring in 2027 with ‘Canada United Tour’ appeared first on NME.",
+   "link": "https://www.nme.com/news/music/neil-young-eyes-return-to-touring-in-2027-with-canada-united-tour-3980100",
+   "pubDate": "2026-12-31T15:26:48.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/12/neil_young_2025.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "The Who are working on their first new album since 2019",
+   "description": "Pete Townshend has confirmed that the band have signed a new record deal and are working on music for 2027\nThe post The Who are working on their first new album since 2019 appeared first on NME.",
+   "link": "https://www.nme.com/news/music/the-who-are-working-on-their-first-new-album-since-2019-3980096",
+   "pubDate": "2026-12-31T14:10:18.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/12/who_townshend_daltrey.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Journey’s Neal Schon and Jonathan Cain reconcile after years of feuding",
+   "description": "Cain has also abandoned his plans to retire from the band, crediting their fans with changing his mind\nThe post Journey’s Neal Schon and Jonathan Cain reconcile after years of feuding appeared first on NME.",
+   "link": "https://www.nme.com/news/music/journeys-neal-schon-and-jonathan-cain-reconcile-after-years-of-feuding-3980092",
+   "pubDate": "2026-12-31T12:29:19.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/12/Neal_Schon_Jonathan_Cain.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "ADÉLA hits out at invasive fan behaviour after strangers turn up at her family home",
+   "description": "The Slovakian singer has reflected on the pressures of fame following her breakthrough year\nThe post ADÉLA hits out at invasive fan behaviour after strangers turn up at her family home appeared first on NME.",
+   "link": "https://www.nme.com/news/music/adela-hits-out-invasive-fan-behaviour-strangers-turn-up-family-home-3980088",
+   "pubDate": "2026-12-31T11:33:02.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/12/adela_live_2026.jpg",
+   "_tipo": "int"
+  },
+  {
+   "title": "Goldie and ‘Wallace & Gromit’ creator Nick Park among those recognised in New Year Honours 2027",
+   "description": "The drum’n’bass pioneer said his late mother would have been “in bits” to learn that he had been made an OBE\nThe post Goldie and ‘Wallace & Gromit’ creator Nick Park among those recognised in New Year Honours 2027 appeared first on NME.",
+   "link": "https://www.nme.com/news/music/goldie-wallace-gromit-nick-park-recognised-new-year-honours-2027-3980084",
+   "pubDate": "2026-12-31T10:47:34.000Z",
+   "thumbnail": "https://www.nme.com/wp-content/uploads/2026/12/Matt_Crossick_Ian_West.jpg",
+   "_tipo": "int"
+  }
+ ]
+}
